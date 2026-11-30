@@ -10,6 +10,7 @@
   <name xml:lang="bg">Akregator</name>
   <name xml:lang="bs">Akregator</name>
   <name xml:lang="ca">Akregator</name>
+  <name xml:lang="ca-valencia">Akregator</name>
   <name xml:lang="cs">Akregator</name>
   <name xml:lang="da">Akregator</name>
   <name xml:lang="de">Akregator</name>
@@ -45,6 +46,9 @@
   <name xml:lang="sk">Akregator</name>
   <name xml:lang="sl">Akregator</name>
   <name xml:lang="sr">Акрегатор</name>
+  <name xml:lang="sr-Latn">Akregator</name>
+  <name xml:lang="sr-ijekavian">Акрегатор</name>
+  <name xml:lang="sr-ijekavianlatin">Akregator</name>
   <name xml:lang="sv">Akregator</name>
   <name xml:lang="ta">அக்றிகேட்டர்</name>
   <name xml:lang="tr">Akregator</name>
@@ -64,6 +68,7 @@
     <p xml:lang="az">Akregator xəbər lenti oxuma tətbiqidir. Yeni xəbərləri izləmək üçün veb bələdçiyə ehtiyac olmadan xəbər saytlarını, blogları və digər RSS/Atom funksiyası olan veb saytlarını izləməyə imkan verir. Akregator həm istifadəsi asan, həm də yüzlərlə xəbər mənbələrini rahatlıqla oxuyacaq qədər güclü hazırlanmışdır. Sürətli axtarış, təkmilləşdirilmış arxivləşdirmə funksiyası və asan xəbər oxumaq üçün daxili veb bələdçi ilə təchiz olunmuşdur.</p>
     <p xml:lang="bg">Akregator е програма за преглед на емисии. Тя ви позволява да следвате сайтове за новини, блогове и други уебсайтове, поддържащи RSS/Atom, без да е необходимо да проверявате ръчно за актуализации, използвайки уеб браузър. Akregator е проектиран да бъде едновременно лесен за използване и да бъде достатъчно мощен, за да прочете удобно стотици източници на новини. Той идва с бързо търсене, усъвършенствана функционалност на архивирането и вътрешен браузър за лесно четене на новини.</p>
     <p xml:lang="ca">L'Akregator és un lector de fonts de notícies. Permet que seguiu els llocs de notícies, blogs i altres llocs web amb el RSS/Atom habilitat, sense necessitat de comprovar manualment si hi ha actualitzacions mitjançant un navegador web. L'Akregator està dissenyat per a ser fàcil d'usar i prou potent per a llegir centenars de fonts de notícies convenientment. Ve amb característiques de cerca ràpida, arxivat avançat i amb un navegador intern per a facilitar la lectura de les notícies.</p>
+    <p xml:lang="ca-valencia">Akregator és un lector de fonts de notícies. Permet que seguiu els llocs de notícies, blogs i altres llocs web amb el RSS/Atom habilitat, sense necessitat de comprovar manualment si hi ha actualitzacions mitjançant un navegador web. Akregator està dissenyat per a ser fàcil d'utilitzar i prou potent per a llegir centenars de fonts de notícies convenientment. Ve amb característiques de busca ràpida, arxivat avançat i amb un navegador intern per a facilitar la lectura de les notícies.</p>
     <p xml:lang="cs">Akregator je čtečka kanálů novinek. Umožňuje vám sledovat nové stránky, blogy a jiné stránky se zapnutou podporou RSS/Atom bez potřeby osobní návštěvy webu pomocí prohlížeče. Akregator je navržen tak, aby byl snadno použitelný a dostatečně výkonný aby mohl pohodlně číst ze stovek zdrojů novinek. Obsahuje rychlý vyhledávač, pokročilé funkce archivování a interní prohlížeč pro snadné čtení novinek.</p>
     <p xml:lang="da">Akregator er en nyhedsfeed-læser. Den lader dig følge nyhedssider, blogs og andre websider udstyret med RSS/Atom uden det er nødvendigt manuelt at tjekke for opdateringer i en webbrowser. Akregator er designet til både at være nem at bruge og at være kraftfuld nok til at læse hundredvis af nyhedskilder på bekvem vis. Den kommer med hurtig søgning, avanceret arkiveringsfunktionalitet og en indbygget browser til nem nyhedslæsning.</p>
     <p xml:lang="de">Akregator ist ein Nachrichtensammler. Sie können damit Nachrichtenseiten, Blogs und andere Webseiten mit RSS/Atom-Quellen abonnieren, ohne die Seite manuell mit dem Webbrowser zu besuchen. Akregator ist einfach zu bedienen und zugleich leistungsfähig genug, um bequem hunderte Nachrichtenquellen zu lesen. Akregator enthält eine schnelle Suche, erweiterte Archivierungsfunktionen und zum einfachen Lesen ist ein Webbrowser integriert.</p>
@@ -96,6 +101,9 @@
     <p xml:lang="sk">Akregator je program na čítanie správ. Umožňuje vám sledovať spravodajské weby, blogy a iné webové stránky s podporou RSS/Atom bez potreby ručnej kontroly aktualizácií pomocou webového prehliadača. Akregator je navrhnutý tak, aby sa dal ľahko používať a aby bol dostatočne výkonný na pohodlné čítanie stoviek spravodajských zdrojov. Je dodávaný s rýchlym vyhľadávaním, pokročilými funkciami archivácie a interným prehliadačom pre ľahké čítanie správ.</p>
     <p xml:lang="sl">Akregator je bralnik novic. Omogoča vam spremljanje novic, spletnih mest, blogovin drugih spletnih mest, ki podpirajo RSS/Atom, ne da bi bilo treba ročno preverjatiposodobitve s pomočjo spletnega brskalnika. Akregator je zasnovan tako, da je enostaven za uporaboin da bo dovolj močan, da lahko priročno bere na stotine virov novic. Omogoča s hitro iskanje, napredne funkcije arhiviranja in internibrskalnik za enostavno branje novic.</p>
     <p xml:lang="sr">Акрегатор је читач довода вести. Омогућава вам да пратите вести, блогове и друге веб сајтове опремљене РСС‑а/атома, без потребе да ручно проверавате допуне преко веб прегледача. Акрегатор је пројектован да истовремено буде лак за употребу и довољно моћан за једноставно праћење великог броја извора вести. Долази са брзом претрагом, напредним архивирањем и интерним прегледачем за лако читање вести.</p>
+    <p xml:lang="sr-Latn">Akregator je čitač dovoda vesti. Omogućava vam da pratite vesti, blogove i druge veb sajtove opremljene RSS‑a/Atoma, bez potrebe da ručno proveravate dopune preko veb pregledača. Akregator je projektovan da istovremeno bude lak za upotrebu i dovoljno moćan za jednostavno praćenje velikog broja izvora vesti. Dolazi sa brzom pretragom, naprednim arhiviranjem i internim pregledačem za lako čitanje vesti.</p>
+    <p xml:lang="sr-ijekavian">Акрегатор је читач довода вијести. Омогућава вам да пратите вијести, блогове и друге веб сајтове опремљене РСС‑а/атома, без потребе да ручно провјеравате допуне преко веб прегледача. Акрегатор је пројектован да истовремено буде лак за употребу и довољно моћан за једноставно праћење великог броја извора вијести. Долази са брзом претрагом, напредним архивирањем и интерним прегледачем за лако читање вијести.</p>
+    <p xml:lang="sr-ijekavianlatin">Akregator je čitač dovoda vijesti. Omogućava vam da pratite vijesti, blogove i druge veb sajtove opremljene RSS‑a/Atoma, bez potrebe da ručno provjeravate dopune preko veb pregledača. Akregator je projektovan da istovremeno bude lak za upotrebu i dovoljno moćan za jednostavno praćenje velikog broja izvora vijesti. Dolazi sa brzom pretragom, naprednim arhiviranjem i internim pregledačem za lako čitanje vijesti.</p>
     <p xml:lang="sv">Akregator är en nyhetskanalläsare. Den gör det möjligt att följa nyhetsplatser, bloggar och andra webbplatser som hanterar RSS/Atom utan att manuellt behöva leta efter uppdateringar med en webbläsare. Akregator är konstruerad för att både vara lätt att använda och kraftfull nog för att bekvämt läsa hundratals nyhetskällor. Den levereras med snabb sökning, avancerad arkiveringsfunktionalitet och en intern webbläsare för att enkelt kunna läsa nyheter.</p>
     <p xml:lang="tr">Akregator, bir haber beslemesi okuyucusudur. Haber sitelerini, blogları ve diğer RSS/Atom beslemelerinin etkin olduğu web sitelerini web tarayıcısı ile elle güncellemeler için denetlemenize gerek kalmadan takip etmenize olanak sağlar. Akregator hem kullanımı kolay hem yüzlerce haber kaynağını kolay şekilde okuyabileceğiniz kadar güçlü olması için tasarlanmıştır. Haber kaynaklarını eklemek için Konqueror tümleştirmesi ile ve kolay haber okuma için dahili bir tarayıcı ile gelir.</p>
     <p xml:lang="uk">Akregator — програма для отримання подач новин. За її допомогою ви можете стежити за сайтами новин, блогами та іншими сайтами з даними RSS/Atom без потреби у перевірці вручну оновлень за допомогою програми для перегляду інтернету. Akregator розроблено простим у користуванні та достатньо потужним для зручного читання сотень джерел новин. У програмі передбачено швидкий пошук, розширені можливості із архівування та вбудований переглядач для полегшення читання новин.</p>
@@ -106,6 +114,7 @@
   <summary xml:lang="ar">واكب تغذياتك</summary>
   <summary xml:lang="bg">Следете емисиите си</summary>
   <summary xml:lang="ca">Mantenir-se al dia amb les vostres fonts</summary>
+  <summary xml:lang="ca-valencia">Mantindre's al dia amb les vostres fonts</summary>
   <summary xml:lang="cs">Sledujte své informační kanály</summary>
   <summary xml:lang="de">Bleiben Sie über Ihre Nachrichtenquellen auf dem Laufenden</summary>
   <summary xml:lang="el">Παρακολουθήστε τις ροές σας</summary>
@@ -134,6 +143,9 @@
   <summary xml:lang="sk">Sledujte svoje kanály</summary>
   <summary xml:lang="sl">Bodite na tekočem s svojimi viri</summary>
   <summary xml:lang="sr">Пратите своје доводе</summary>
+  <summary xml:lang="sr-Latn">Pratite svoje dovode</summary>
+  <summary xml:lang="sr-ijekavian">Пратите своје доводе</summary>
+  <summary xml:lang="sr-ijekavianlatin">Pratite svoje dovode</summary>
   <summary xml:lang="sv">Håll dig uppdaterad med dina kanaler</summary>
   <summary xml:lang="tr">Beslemelerinizi takip edin</summary>
   <summary xml:lang="ug">مەنبەلەرنى يېڭى پېتى تۇتىدۇ</summary>
@@ -162,6 +174,7 @@
       <caption xml:lang="az">Xəbərlərin Kontact-da Akregator ilə oxunması</caption>
       <caption xml:lang="bg">Преглед на емисии в Kontact с Akregator</caption>
       <caption xml:lang="ca">Llegint fonts al Kontact amb l'Akregator</caption>
+      <caption xml:lang="ca-valencia">Llegint fonts en Kontact amb Akregator</caption>
       <caption xml:lang="cs">Čtení kanálů v Kontactu pomocí Akregatoru</caption>
       <caption xml:lang="da">Læser feeds i Kontact med Akregator</caption>
       <caption xml:lang="de">Nachrichtenquellen in Kontact mit Akregator lesen</caption>
@@ -180,7 +193,7 @@
       <caption xml:lang="id">Membaca feed di Kontact menggunakan Akregator</caption>
       <caption xml:lang="is">Straumar lesnir í Kontact með Akregator</caption>
       <caption xml:lang="it">Lettura di notizie in Kontact con Akregator</caption>
-      <caption xml:lang="ka">წაიკთხეთ სიახლეები Kontact-ში Akragator-თან ერთად</caption>
+      <caption xml:lang="ka">წაიკითხეთ სიახლეები Kotact-ში Akragator-თან ერთად</caption>
       <caption xml:lang="ko">Akregator로 Kontact에서 피드 읽기</caption>
       <caption xml:lang="lt">Sklaidos kanalų skaitymas Kontact programoje naudojant Akregator</caption>
       <caption xml:lang="lv">Plūsmu lasīšana „Kontact“ programmā ar „Akregator“</caption>
@@ -194,6 +207,9 @@
       <caption xml:lang="sk">Čítanie informačných kanálov v Kontact s Akregator</caption>
       <caption xml:lang="sl">Branje virov v Kontaktu z Akregatorjem</caption>
       <caption xml:lang="sr">Читање довода у Контакту помоћу Акрегатора</caption>
+      <caption xml:lang="sr-Latn">Čitanje dovoda u Kontactu pomoću Akregatora</caption>
+      <caption xml:lang="sr-ijekavian">Читање довода у Контакту помоћу Акрегатора</caption>
+      <caption xml:lang="sr-ijekavianlatin">Čitanje dovoda u Kontactu pomoću Akregatora</caption>
       <caption xml:lang="sv">Läsa kanaler i Kontact med Akregator</caption>
       <caption xml:lang="tr">Akregator ile Kontact’te beslemeleri okuma</caption>
       <caption xml:lang="uk">Читання подач у Kontact за допомогою Akregator</caption>
@@ -214,6 +230,7 @@
           <li xml:lang="ar">أصبح برنامج Miniflux متاحًا الآن. انظر الخيار الجديد «أضف حساب عبر الإنترنت» في قائمة ملف لفتح معالج حساب Miniflux.</li>
           <li xml:lang="bg">Вече се поддържа Miniflux. Вижте новата опция „Добавяне на онлайн акаунт“ в менюто „Файл“, за да отворите помощника за акаунти на Miniflux.</li>
           <li xml:lang="ca">Ara s'admet el Miniflux. Vegeu l'opció nova «Afegeix un compte en línia» al menú Fitxer per a obrir l'assistent de comptes del Miniflux.</li>
+          <li xml:lang="ca-valencia">Ara s'admet Miniflux. Vegeu l'opció nova «Afig un compte en línia» en el menú Fitxer per a obrir l'assistent de comptes de Miniflux.</li>
           <li xml:lang="cs">Nyní je podporován Miniflux. V nabídce Soubor najdete novou možnost "Přidat online účet", pomocí které můžete spustit průvodce nastavením účtu Miniflux.</li>
           <li xml:lang="es">Se ha implementado la compatibilidad con Miniflux. Consulte la nueva opción «Añadir cuenta en línea» del menú «Archivo» para abrir el asistente de cuentas Miniflux.</li>
           <li xml:lang="eu">Orain Miniflux onartzen da. Miniflux kontuaren morroia irekitzeko, erabili Fitxategia menuko «Lerroko kontua gehitu» aukera berria.</li>
@@ -222,7 +239,7 @@
           <li xml:lang="he">מעתה יש תמיכה ב־Miniflux. מופיע תחת האפשרות „הוספת חשבון מקוון” בתפריט קובץ כדי לפתוח את אשף חשבונות ה־Miniflux.</li>
           <li xml:lang="ia">Miniflux es ora supportate. Vide le nove option "Adde conto in linea" in le menu File pro aperir le assistente de conto Miniflux.</li>
           <li xml:lang="it">Miniflux è ora supportato. Vedere la nuova opzione «Aggiungi account in linea» nel menu file per aprire la procedura guidata di Miniflux.</li>
-          <li xml:lang="ka">ახლა მხარდაჭერილია Miniflux. Miniflux-ის ანგარიშის ოსტატის გასახსნელად იხილეთ ახალი 'ონლაინანგარიშის დამატების' პარამეტრი ფაილის მენიუში.</li>
+          <li xml:lang="ka">Miniflux ახლა მხარდაჭერილია. იხილეთ ახალი ვარიანტი "ინტერნეტანგარიშის დამატება" ფაილის მენიუში Miniflux ანგარიშის ოსტატის გასახსნელად.</li>
           <li xml:lang="ko">이제 Miniflux를 지원합니다. 파일 메뉴의 "온라인 계정 추가" 옵션을 통해서 Miniflux 계정 마법사를 열면 됩니다.</li>
           <li xml:lang="lt">Dabar yra palaikoma Miniflux. Žiūrėkite Failo meniu naują parinktį „Pridėti internetinę paskyrą“ norėdami atverti Miniflux paskyros vediklį.</li>
           <li xml:lang="lv">Atbalstīts arī „Miniflux“. Lai atvērtu „Miniflux“ konta vedni, meklējiet jauno „Pievienot tiešsaistes kontu“ opciju Datnes izvēlnē</li>
@@ -232,6 +249,9 @@
           <li xml:lang="sk">Teraz je podporovaný Miniflux. Sprievodcu účtom Miniflux otvoríte novou možnosťou „Pridať online účet“ v ponuke Súbor.</li>
           <li xml:lang="sl">Miniflux je zdaj podprt. Oglejte novo možnost »Dodaj spletni račun« v meniju Datoteka za odpiranje čarovnika za račun Minflux.</li>
           <li xml:lang="sr">Miniflux је сада подржан. Погледајте нову опцију „Додај налог на вези“ у менију „Фајл“ да бисте отворили чаробњак за Miniflux налог.</li>
+          <li xml:lang="sr-Latn">Miniflux je sada podržan. Pogledajte novu opciju „Dodaj nalog na vezi“ u meniju „Fajl“ da biste otvorili čarobnjak za Miniflux nalog.</li>
+          <li xml:lang="sr-ijekavian">Miniflux је сада подржан. Погледајте нову опцију „Додај налог на вези“ у менију „Фајл“ да бисте отворили чаробњак за Miniflux налог.</li>
+          <li xml:lang="sr-ijekavianlatin">Miniflux je sada podržan. Pogledajte novu opciju „Dodaj nalog na vezi“ u meniju „Fajl“ da biste otvorili čarobnjak za Miniflux nalog.</li>
           <li xml:lang="sv">Miniflux stöds nu. Se det nya alternativet "Lägg till nätkonto" i menyn Arkiv för att öppna Miniflux kontoguide.</li>
           <li xml:lang="tr">Miniflux artık destekleniyor. Miniflux hesap sihirbazını açmak için Dosya menüsündeki “Çevrim İçi Hesap Ekle” seçeneğini kullanın.</li>
           <li xml:lang="uk">У новій версії передбачено підтримку Miniflux. Див. новий пункт «Додати обліковий запис у мережі» у меню «Файл», щоб відкрити майстер облікових записів Miniflux.</li>
@@ -265,6 +285,7 @@
           <li xml:lang="ar">أضاف دعم ويندوز.</li>
           <li xml:lang="bg">Добавяне на поддръжка на прозорци</li>
           <li xml:lang="ca">Afegeix la implementació del Windows.</li>
+          <li xml:lang="ca-valencia">Afig la implementació de Windows.</li>
           <li xml:lang="cs">Přidána podpora oken.</li>
           <li xml:lang="de">Windows-Unterstützung hinzugefügt.</li>
           <li xml:lang="es">Se ha añadido compatibilidad con Windows.</li>
@@ -286,6 +307,9 @@
           <li xml:lang="sk">Pridať podporu pre Windows.</li>
           <li xml:lang="sl">Dodaj podporo za okna.</li>
           <li xml:lang="sr">Додата подршка за Виндоуз.</li>
+          <li xml:lang="sr-Latn">Dodata podrška za Windows.</li>
+          <li xml:lang="sr-ijekavian">Додата подршка за Виндоуз.</li>
+          <li xml:lang="sr-ijekavianlatin">Dodata podrška za Windows.</li>
           <li xml:lang="sv">Tillägg av fönsterstöd.</li>
           <li xml:lang="tr">Windows desteği eklendi.</li>
           <li xml:lang="uk">Додано підтримку Windows.</li>
@@ -303,6 +327,7 @@
           <li xml:lang="ar">تكامل مع أنشطة بلازما</li>
           <li xml:lang="bg">Активирана интеграция в дейности на Plasma</li>
           <li xml:lang="ca">Implementa les Activitats del Plasma.</li>
+          <li xml:lang="ca-valencia">Implementa les Activitats de Plasma.</li>
           <li xml:lang="cs">Implementována Aktivita Plasma.</li>
           <li xml:lang="de">Plasma-Aktivität implementiert.</li>
           <li xml:lang="es">Implementar actividades de Plasma.</li>
@@ -324,6 +349,9 @@
           <li xml:lang="sk">Implementovať aktivitu Plasma.</li>
           <li xml:lang="sl">Izvedi dejavnosti Plasme.</li>
           <li xml:lang="sr">Уведена подршка за плазма активности.</li>
+          <li xml:lang="sr-Latn">Uvedena podrška za plasma aktivnosti.</li>
+          <li xml:lang="sr-ijekavian">Уведена подршка за плазма активности.</li>
+          <li xml:lang="sr-ijekavianlatin">Uvedena podrška za plasma aktivnosti.</li>
           <li xml:lang="sv">Implementera Plasma-aktivitet.</li>
           <li xml:lang="tr">Plasma Etkinlikler desteği gerçeklendi.</li>
           <li xml:lang="uk">Реалізовано простори дій Плазми.</li>
@@ -332,6 +360,7 @@
           <li xml:lang="ar">أضف منبثقة ما الجديد جديدة</li>
           <li xml:lang="bg">Добавяне на нов уиджет "Какво ново".</li>
           <li xml:lang="ca">Afegeix un giny nou «Què hi ha de nou».</li>
+          <li xml:lang="ca-valencia">Afig un giny nou «Què hi ha de nou».</li>
           <li xml:lang="cs">Přidat nový widget „Co je nového“.</li>
           <li xml:lang="de">Neues Miniprogramm mit Neuerungen hinzugefügt.</li>
           <li xml:lang="es">Añadir nuevo elemento de novedades.</li>
@@ -353,6 +382,9 @@
           <li xml:lang="sk">Pridať nový widget Čo je nové.</li>
           <li xml:lang="sl">Doda nov gradnik kaj je novega.</li>
           <li xml:lang="sr">Додат нови виџет „Шта је ново“.</li>
+          <li xml:lang="sr-Latn">Dodat novi vidžet „Šta je novo“.</li>
+          <li xml:lang="sr-ijekavian">Додат нови виџет „Шта је ново“.</li>
+          <li xml:lang="sr-ijekavianlatin">Dodat novi vidžet „Šta je novo“.</li>
           <li xml:lang="sv">Lägg till ny vad-är-nytt grafisk komponent.</li>
           <li xml:lang="tr">“Neler Yeni” araç takımı eklendi.</li>
           <li xml:lang="ug">يېڭىلىق ئەپچە قوشىدۇ.</li>
@@ -378,6 +410,7 @@
         <p xml:lang="ar">نُقل إلى Qt6.</p>
         <p xml:lang="bg">Портиране към Qt 6.</p>
         <p xml:lang="ca">Adaptació a les Qt6.</p>
+        <p xml:lang="ca-valencia">Adaptació a les Qt6.</p>
         <p xml:lang="cs">Portování na Qt 6</p>
         <p xml:lang="es">Adaptación a Qt6.</p>
         <p xml:lang="fr">Porté sous Qt6</p>
@@ -392,6 +425,9 @@
         <p xml:lang="sk">Portované na Qt6.</p>
         <p xml:lang="sl">Preneseno na Qt6.</p>
         <p xml:lang="sr">Пренесено на КуТ 6.</p>
+        <p xml:lang="sr-Latn">Preneseno na Qt 6.</p>
+        <p xml:lang="sr-ijekavian">Пренесено на КуТ 6.</p>
+        <p xml:lang="sr-ijekavianlatin">Preneseno na Qt 6.</p>
         <p xml:lang="tr">Qt6’ya aktarıldı.</p>
         <p xml:lang="uk">Портовано на Qt6.</p>
         <p xml:lang="zh-CN">移植至Qt6。</p>
