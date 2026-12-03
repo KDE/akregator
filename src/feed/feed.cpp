@@ -194,7 +194,7 @@ Akregator::Feed *Feed::fromOPML(const QDomElement &e, Backend::Storage *storage)
 
 #if HAVE_ACTIVITY_SUPPORT
     feed->setActivityEnabled(e.attribute(u"activityEnabled"_s) == "true"_L1);
-    feed->setActivities(e.attribute(u"activities"_s).split(u';'));
+    feed->setActivities(e.attribute(u"activities"_s).split(u';', Qt::SkipEmptyParts));
 #endif
 
     return feed;
@@ -606,7 +606,9 @@ QDomElement Feed::toOPML(QDomElement parent, QDomDocument document) const
     if (d->m_activityEnabled) {
         el.setAttribute(u"activityEnabled"_s, u"true"_s);
     }
-    el.setAttribute(u"activities"_s, d->m_activities.join(u';'));
+    if (!d->m_activities.isEmpty()) {
+        el.setAttribute(u"activities"_s, d->m_activities.join(u';'));
+    }
 #endif
     el.setAttribute(u"type"_s, u"rss"_s); // despite some additional fields, it is still "rss" OPML
     el.setAttribute(u"version"_s, u"RSS"_s);
