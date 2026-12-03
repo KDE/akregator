@@ -74,7 +74,7 @@ const TreeNode *nodeForIndex(const QModelIndex &index, const FeedList *feedList)
     return (!index.isValid() || !feedList) ? nullptr : feedList->findByID(index.internalId());
 }
 }
-// TODO add activities support here.
+
 FilterSubscriptionProxyModel::FilterSubscriptionProxyModel(QObject *parent)
     : QSortFilterProxyModel(parent)
     , m_selectedHierarchy()
@@ -90,8 +90,6 @@ void FilterSubscriptionProxyModel::activitiesChanged()
 {
 #if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
     beginFilterChange();
-#endif
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
     endFilterChange(QSortFilterProxyModel::Direction::Rows);
 #else
     invalidateFilter();
