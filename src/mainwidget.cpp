@@ -325,6 +325,9 @@ void MainWidget::slotSettingsChanged()
 {
     m_tabWidget->slotSettingsChanged();
     m_articleViewer->updateAfterConfigChanged();
+#if HAVE_ACTIVITY_SUPPORT
+    Kernel::self()->activitiesManager()->setEnabled(Akregator::Settings::self()->plasmaActivitySupport());
+#endif
 }
 
 void MainWidget::slotSetFocusToViewer()
