@@ -223,6 +223,7 @@
     <binary>akregator</binary>
   </provides>
   <releases>
+    <release version="6.9.0" date="2026-12-10"/>
     <release version="6.9.0" date="2026-12-10">
       <description>
         <ul>
