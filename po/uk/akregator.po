@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akregator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-12 01:02+0000\n"
+"POT-Creation-Date: 2026-12-04 01:02+0000\n"
 "PO-Revision-Date: 2026-10-27 12:10+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -1003,7 +1003,7 @@ msgstr "Скидати вміст швидкого фільтрування пі
 #: kontactplugin/akregator_plugin.cpp:28 src/aboutdata.cpp:21
 #: src/akregator_part.cpp:130
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:144
-#: src/mainwidget.cpp:136 src/mainwidget.cpp:1330 src/trayicon.cpp:40
+#: src/mainwidget.cpp:136 src/mainwidget.cpp:1333 src/trayicon.cpp:40
 #: src/trayicon.cpp:53
 #, kde-format
 msgid "Akregator"
@@ -2214,7 +2214,7 @@ msgstr "Можна переглядати декілька статей у рі�
 msgid "Articles list."
 msgstr "Список статей."
 
-#: src/mainwidget.cpp:256 src/mainwidget.cpp:680
+#: src/mainwidget.cpp:256 src/mainwidget.cpp:683
 #, kde-format
 msgid "Articles"
 msgstr "Статті"
@@ -2224,7 +2224,7 @@ msgstr "Статті"
 msgid "About"
 msgstr "Про"
 
-#: src/mainwidget.cpp:820
+#: src/mainwidget.cpp:823
 #, kde-format
 msgid ""
 "<qt>Are you sure you want to mark <b>all articles in the feed</b> as read?</"
@@ -2233,19 +2233,19 @@ msgstr ""
 "<qt>Ви впевнені, що хочете позначити <b>усі статті у подачі</b> як прочитані?"
 "</qt>"
 
-#: src/mainwidget.cpp:821
+#: src/mainwidget.cpp:824
 #, kde-format
 msgctxt "@title:window"
 msgid "Mark Feed as Read"
 msgstr "Позначення подачі як прочитаної"
 
-#: src/mainwidget.cpp:824
+#: src/mainwidget.cpp:827
 #, kde-format
 msgid "<qt>Are you sure you want to mark <b>all feeds</b> as read?</qt>"
 msgstr ""
 "<qt>Ви впевнені, що хочете позначити <b>усі подачі</b> як прочитані?</qt>"
 
-#: src/mainwidget.cpp:826
+#: src/mainwidget.cpp:829
 #, kde-format
 msgid ""
 "<qt>Are you sure you want to mark <b>all feeds in the folder</b> as read?</"
@@ -2254,28 +2254,28 @@ msgstr ""
 "<qt>Ви впевнені, що хочете позначити <b>усі подачі у теці</b> як прочитані?</"
 "qt>"
 
-#: src/mainwidget.cpp:828
+#: src/mainwidget.cpp:831
 #, kde-format
 msgctxt "@title:window"
 msgid "Mark Feeds as Read"
 msgstr "Позначення подач як прочитаних"
 
-#: src/mainwidget.cpp:893 src/mainwidget.cpp:902 src/mainwidget.cpp:1303
+#: src/mainwidget.cpp:896 src/mainwidget.cpp:905 src/mainwidget.cpp:1306
 #, kde-format
 msgid "Networking is not available."
 msgstr "Мережа недоступна."
 
-#: src/mainwidget.cpp:910
+#: src/mainwidget.cpp:913
 #, kde-format
 msgid "Fetching Feeds…"
 msgstr "Отримання подач…"
 
-#: src/mainwidget.cpp:1108
+#: src/mainwidget.cpp:1111
 #, kde-format
 msgid "<qt>Are you sure you want to delete article <b>%1</b>?</qt>"
 msgstr "<qt>Ви впевнені, що хочете вилучити статтю <b>%1</b>?</qt>"
 
-#: src/mainwidget.cpp:1111
+#: src/mainwidget.cpp:1114
 #, kde-format
 msgid "<qt>Are you sure you want to delete the selected article?</qt>"
 msgid_plural ""
@@ -2285,13 +2285,13 @@ msgstr[1] "<qt>Ви впевнені, що хочете вилучити %1 ви
 msgstr[2] "<qt>Ви впевнені, що хочете вилучити %1 вибраних статей?</qt>"
 msgstr[3] "<qt>Ви впевнені, що хочете вилучити %1 вибрану статтю?</qt>"
 
-#: src/mainwidget.cpp:1118
+#: src/mainwidget.cpp:1121
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Article"
 msgstr "Вилучення статті"
 
-#: src/mainwidget.cpp:1300
+#: src/mainwidget.cpp:1303
 #, kde-format
 msgid "Networking is available now."
 msgstr "Доступ до мережі відкрито."
@@ -2510,24 +2510,24 @@ msgstr "Не вдалось прочитати подачу (невідомий 
 msgid "Could not read feed (invalid feed)"
 msgstr "Не вдалось прочитати подачу (некоректна подача)"
 
-#: src/subscription/subscriptionlistmodel.cpp:271
+#: src/subscription/subscriptionlistmodel.cpp:269
 #, kde-format
 msgid "Could not fetch feed: %1"
 msgstr "Не вдалось отримати подачу: %1"
 
-#: src/subscription/subscriptionlistmodel.cpp:320
+#: src/subscription/subscriptionlistmodel.cpp:318
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Feeds"
 msgstr "Подачі"
 
-#: src/subscription/subscriptionlistmodel.cpp:322
+#: src/subscription/subscriptionlistmodel.cpp:320
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Unread"
 msgstr "Непрочитані"
 
-#: src/subscription/subscriptionlistmodel.cpp:324
+#: src/subscription/subscriptionlistmodel.cpp:322
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Total"
