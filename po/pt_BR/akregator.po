@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akregator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-27 01:00+0000\n"
+"POT-Creation-Date: 2026-12-04 03:10+0000\n"
 "PO-Revision-Date: 2026-10-27 10:23-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -996,7 +996,7 @@ msgstr "Restaura o filtro rápido ao mudar de fontes de notícias."
 #: kontactplugin/akregator_plugin.cpp:28 src/aboutdata.cpp:21
 #: src/akregator_part.cpp:126
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:144
-#: src/mainwidget.cpp:134 src/mainwidget.cpp:1328 src/trayicon.cpp:40
+#: src/mainwidget.cpp:134 src/mainwidget.cpp:1331 src/trayicon.cpp:40
 #: src/trayicon.cpp:53
 #, kde-format
 msgid "Akregator"
@@ -2194,7 +2194,7 @@ msgstr "Você pode visualizar múltiplos artigos usando várias abas abertas."
 msgid "Articles list."
 msgstr "Lista de artigos."
 
-#: src/mainwidget.cpp:256 src/mainwidget.cpp:680
+#: src/mainwidget.cpp:256 src/mainwidget.cpp:683
 #, kde-format
 msgid "Articles"
 msgstr "Artigos"
@@ -2204,7 +2204,7 @@ msgstr "Artigos"
 msgid "About"
 msgstr "Sobre"
 
-#: src/mainwidget.cpp:819
+#: src/mainwidget.cpp:822
 #, kde-format
 msgid ""
 "<qt>Are you sure you want to mark <b>all articles in the feed</b> as read?</"
@@ -2213,20 +2213,20 @@ msgstr ""
 "<qt>Tem certeza que deseja marcar <b>todos os artigos na fonte de notícia</"
 "b> como lida?</qt>"
 
-#: src/mainwidget.cpp:820
+#: src/mainwidget.cpp:823
 #, kde-format
 msgctxt "@title:window"
 msgid "Mark Feed as Read"
 msgstr "Marcar fonte de notícias como lida"
 
-#: src/mainwidget.cpp:823
+#: src/mainwidget.cpp:826
 #, kde-format
 msgid "<qt>Are you sure you want to mark <b>all feeds</b> as read?</qt>"
 msgstr ""
 "<qt>Tem certeza que deseja marcar <b>todas as fontes de notícias</b> como "
 "lida?</qt>"
 
-#: src/mainwidget.cpp:825
+#: src/mainwidget.cpp:828
 #, kde-format
 msgid ""
 "<qt>Are you sure you want to mark <b>all feeds in the folder</b> as read?</"
@@ -2235,28 +2235,28 @@ msgstr ""
 "<qt>Tem certeza que deseja marcar <b>todas as fontes de notícias na pasta</"
 "b> como lida?</qt>"
 
-#: src/mainwidget.cpp:827
+#: src/mainwidget.cpp:830
 #, kde-format
 msgctxt "@title:window"
 msgid "Mark Feeds as Read"
 msgstr "Marcar fontes de notícias como lidas"
 
-#: src/mainwidget.cpp:891 src/mainwidget.cpp:900 src/mainwidget.cpp:1301
+#: src/mainwidget.cpp:894 src/mainwidget.cpp:903 src/mainwidget.cpp:1304
 #, kde-format
 msgid "Networking is not available."
 msgstr "A rede não está disponível."
 
-#: src/mainwidget.cpp:908
+#: src/mainwidget.cpp:911
 #, kde-format
 msgid "Fetching Feeds…"
 msgstr "Atualizando as fontes de notícias…"
 
-#: src/mainwidget.cpp:1106
+#: src/mainwidget.cpp:1109
 #, kde-format
 msgid "<qt>Are you sure you want to delete article <b>%1</b>?</qt>"
 msgstr "<qt>Deseja excluir o artigo <b>%1</b>?</qt>"
 
-#: src/mainwidget.cpp:1109
+#: src/mainwidget.cpp:1112
 #, kde-format
 msgid "<qt>Are you sure you want to delete the selected article?</qt>"
 msgid_plural ""
@@ -2264,13 +2264,13 @@ msgid_plural ""
 msgstr[0] "<qt>Deseja excluir o artigo selecionado?</qt>"
 msgstr[1] "<qt>Deseja excluir os %1 artigos selecionados?</qt>"
 
-#: src/mainwidget.cpp:1116
+#: src/mainwidget.cpp:1119
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Article"
 msgstr "Excluir artigo"
 
-#: src/mainwidget.cpp:1298
+#: src/mainwidget.cpp:1301
 #, kde-format
 msgid "Networking is available now."
 msgstr "A rede está agora disponível."
@@ -2484,24 +2484,24 @@ msgstr "Não foi possível ler a fonte de notícias (formato desconhecido)"
 msgid "Could not read feed (invalid feed)"
 msgstr "Não foi possível ler a fonte de notícias (fonte inválida)"
 
-#: src/subscription/subscriptionlistmodel.cpp:271
+#: src/subscription/subscriptionlistmodel.cpp:269
 #, kde-format
 msgid "Could not fetch feed: %1"
 msgstr "Não foi possível atualizar a fonte de notícias: %1"
 
-#: src/subscription/subscriptionlistmodel.cpp:320
+#: src/subscription/subscriptionlistmodel.cpp:318
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Feeds"
 msgstr "Fontes de notícias"
 
-#: src/subscription/subscriptionlistmodel.cpp:322
+#: src/subscription/subscriptionlistmodel.cpp:320
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Unread"
 msgstr "Não lidos"
 
-#: src/subscription/subscriptionlistmodel.cpp:324
+#: src/subscription/subscriptionlistmodel.cpp:322
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Total"

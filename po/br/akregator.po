@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: all2.po\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-27 01:00+0000\n"
+"POT-Creation-Date: 2026-12-04 03:10+0000\n"
 "PO-Revision-Date: 2004-09-20 15:44+0200\n"
 "Last-Translator: Thierry Vignaud <tvignaud@mandriva.com>\n"
 "Language-Team: br <LL@li.org>\n"
@@ -982,7 +982,7 @@ msgstr ""
 #: kontactplugin/akregator_plugin.cpp:28 src/aboutdata.cpp:21
 #: src/akregator_part.cpp:126
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:144
-#: src/mainwidget.cpp:134 src/mainwidget.cpp:1328 src/trayicon.cpp:40
+#: src/mainwidget.cpp:134 src/mainwidget.cpp:1331 src/trayicon.cpp:40
 #: src/trayicon.cpp:53
 #, kde-format
 msgid "Akregator"
@@ -2203,7 +2203,7 @@ msgstr ""
 msgid "Articles list."
 msgstr "Roll ar pennadoù."
 
-#: src/mainwidget.cpp:256 src/mainwidget.cpp:680
+#: src/mainwidget.cpp:256 src/mainwidget.cpp:683
 #, kde-format
 msgid "Articles"
 msgstr "Pennadoù"
@@ -2213,25 +2213,25 @@ msgstr "Pennadoù"
 msgid "About"
 msgstr "Diwar-benn"
 
-#: src/mainwidget.cpp:819
+#: src/mainwidget.cpp:822
 #, fuzzy, kde-format
 msgid ""
 "<qt>Are you sure you want to mark <b>all articles in the feed</b> as read?</"
 "qt>"
 msgstr "<qt>Ha sur oc'h bezañ mennet da zilemel ar pennad <b>%1</b> ?</qt>"
 
-#: src/mainwidget.cpp:820
+#: src/mainwidget.cpp:823
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Mark Feed as Read"
 msgstr "&Merkañ ar pennad"
 
-#: src/mainwidget.cpp:823
+#: src/mainwidget.cpp:826
 #, fuzzy, kde-format
 msgid "<qt>Are you sure you want to mark <b>all feeds</b> as read?</qt>"
 msgstr "<qt>Ha sur oc'h bezañ mennet da zilemel ar pennad <b>%1</b> ?</qt>"
 
-#: src/mainwidget.cpp:825
+#: src/mainwidget.cpp:828
 #, fuzzy, kde-format
 #| msgid "<qt>Are you sure you want to delete the %1 selected articles?</qt>"
 msgid ""
@@ -2239,28 +2239,28 @@ msgid ""
 "qt>"
 msgstr "<qt>Ha sur oc'h bezañ mennet da zilemel ar %1 pennad dibabet ?</qt>"
 
-#: src/mainwidget.cpp:827
+#: src/mainwidget.cpp:830
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Mark Feeds as Read"
 msgstr "&Merkañ ar pennad"
 
-#: src/mainwidget.cpp:891 src/mainwidget.cpp:900 src/mainwidget.cpp:1301
+#: src/mainwidget.cpp:894 src/mainwidget.cpp:903 src/mainwidget.cpp:1304
 #, kde-format
 msgid "Networking is not available."
 msgstr ""
 
-#: src/mainwidget.cpp:908
+#: src/mainwidget.cpp:911
 #, fuzzy, kde-format
 msgid "Fetching Feeds…"
 msgstr "&Degas"
 
-#: src/mainwidget.cpp:1106
+#: src/mainwidget.cpp:1109
 #, kde-format
 msgid "<qt>Are you sure you want to delete article <b>%1</b>?</qt>"
 msgstr "<qt>Ha sur oc'h bezañ mennet da zilemel ar pennad <b>%1</b> ?</qt>"
 
-#: src/mainwidget.cpp:1109
+#: src/mainwidget.cpp:1112
 #, fuzzy, kde-format
 #| msgid "<qt>Are you sure you want to delete the %1 selected articles?</qt>"
 msgid "<qt>Are you sure you want to delete the selected article?</qt>"
@@ -2269,14 +2269,14 @@ msgid_plural ""
 msgstr[0] "<qt>Ha sur oc'h bezañ mennet da zilemel ar %1 pennad dibabet ?</qt>"
 msgstr[1] ""
 
-#: src/mainwidget.cpp:1116
+#: src/mainwidget.cpp:1119
 #, fuzzy, kde-format
 #| msgid "Delete Article"
 msgctxt "@title:window"
 msgid "Delete Article"
 msgstr "Lemel ar pennad"
 
-#: src/mainwidget.cpp:1298
+#: src/mainwidget.cpp:1301
 #, kde-format
 msgid "Networking is available now."
 msgstr ""
@@ -2484,26 +2484,26 @@ msgstr ""
 msgid "Could not read feed (invalid feed)"
 msgstr ""
 
-#: src/subscription/subscriptionlistmodel.cpp:271
+#: src/subscription/subscriptionlistmodel.cpp:269
 #, kde-format
 msgid "Could not fetch feed: %1"
 msgstr ""
 
-#: src/subscription/subscriptionlistmodel.cpp:320
+#: src/subscription/subscriptionlistmodel.cpp:318
 #, fuzzy, kde-format
 #| msgid "Feed"
 msgctxt "Feedlist's column header"
 msgid "Feeds"
 msgstr "Magañ"
 
-#: src/subscription/subscriptionlistmodel.cpp:322
+#: src/subscription/subscriptionlistmodel.cpp:320
 #, fuzzy, kde-format
 #| msgid "Unread"
 msgctxt "Feedlist's column header"
 msgid "Unread"
 msgstr "Anlennet"
 
-#: src/subscription/subscriptionlistmodel.cpp:324
+#: src/subscription/subscriptionlistmodel.cpp:322
 #, fuzzy, kde-format
 #| msgid "Total"
 msgctxt "Feedlist's column header"
