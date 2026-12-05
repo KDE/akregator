@@ -18,6 +18,7 @@
 #include <KPluginFactory>
 #include <KSharedConfig>
 #include <QUrl>
+#include <kconfig_version.h>
 #include <qt6keychain/keychain.h>
 
 using namespace Akregator;
@@ -96,7 +97,11 @@ bool MinifluxPlugin::createAccountFromWizard(const QString &accountName, const Q
     group.writeEntry("accounts", accounts);
     KConfigGroup accountGroup = accountConfigGroup(accountName);
     accountGroup.writeEntry("serverUrl", serverUrl.toString());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    KSharedConfig::openConfig()->syncNow();
+#else
     KSharedConfig::openConfig()->sync();
+#endif
     storeApiToken(accountName, apiToken);
 
     createAccount(accountName, serverUrl, apiToken);
@@ -153,7 +158,11 @@ void MinifluxPlugin::editAccount(MinifluxAccount *account)
 
         KConfigGroup accountGroup = accountConfigGroup(accountName);
         accountGroup.writeEntry("serverUrl", serverUrl.toString());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        KSharedConfig::openConfig()->syncNow();
+#else
         KSharedConfig::openConfig()->sync();
+#endif
         storeApiToken(accountName, apiToken);
 
         account->setCredentials(serverUrl, apiToken);
@@ -227,7 +236,11 @@ void MinifluxPlugin::storeApiToken(const QString &accountName, const QString &ap
             // The token is safely in the wallet; drop the legacy plaintext copy.
             accountGroup.deleteEntry("apiToken");
         }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        KSharedConfig::openConfig()->syncNow();
+#else
         KSharedConfig::openConfig()->sync();
+#endif
     });
     job->start();
 }

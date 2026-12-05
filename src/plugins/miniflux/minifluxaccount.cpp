@@ -17,6 +17,7 @@
 #include <KJob>
 #include <KSharedConfig>
 #include <QHash>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 using namespace Akregator;
@@ -205,7 +206,11 @@ void MinifluxAccount::removeFromConfig()
     accounts.removeAll(m_accountName);
     group.writeEntry("accounts", accounts);
     KSharedConfig::openConfig()->deleteGroup(u"MinifluxAccount-"_s + m_accountName);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    KSharedConfig::openConfig()->syncNow();
+#else
     KSharedConfig::openConfig()->sync();
+#endif
 }
 
 void MinifluxAccount::onPollTimer()
