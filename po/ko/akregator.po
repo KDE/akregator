@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdepim\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2026-11-21 23:26+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -2264,7 +2264,7 @@ msgid_plural "<i>and %1 others</i>"
 msgstr[0] "<i>그리고 %1개 더</i>"
 
 #: src/plugins/addaccountwizard.cpp:22
-#: src/plugins/miniflux/minifluxplugin.cpp:90
+#: src/plugins/miniflux/minifluxplugin.cpp:91
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Online Account"
@@ -2353,12 +2353,12 @@ msgstr "연결 실패"
 msgid "HTTP error %1"
 msgstr "HTTP 오류 %1"
 
-#: src/plugins/miniflux/minifluxplugin.cpp:73
+#: src/plugins/miniflux/minifluxplugin.cpp:74
 #, kde-format
 msgid "Miniflux"
 msgstr "Miniflux"
 
-#: src/plugins/miniflux/minifluxplugin.cpp:90
+#: src/plugins/miniflux/minifluxplugin.cpp:91
 #, kde-format
 msgid "An account named “%1” already exists."
 msgstr "이름이 “%1”인 계정이 이미 존재합니다."

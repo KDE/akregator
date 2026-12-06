@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akregator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:02+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2026-10-27 07:46+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -2333,7 +2333,7 @@ msgstr[2] "<i>и %1 других</i>"
 msgstr[3] "<i>и %1 другая</i>"
 
 #: src/plugins/addaccountwizard.cpp:22
-#: src/plugins/miniflux/minifluxplugin.cpp:90
+#: src/plugins/miniflux/minifluxplugin.cpp:91
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Online Account"
@@ -2422,12 +2422,12 @@ msgstr "Сбой подключения"
 msgid "HTTP error %1"
 msgstr "Ошибка HTTP %1"
 
-#: src/plugins/miniflux/minifluxplugin.cpp:73
+#: src/plugins/miniflux/minifluxplugin.cpp:74
 #, kde-format
 msgid "Miniflux"
 msgstr "Miniflux"
 
-#: src/plugins/miniflux/minifluxplugin.cpp:90
+#: src/plugins/miniflux/minifluxplugin.cpp:91
 #, kde-format
 msgid "An account named “%1” already exists."
 msgstr "Учётная запись с именем «%1» уже существует."
