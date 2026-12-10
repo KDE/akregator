@@ -247,7 +247,6 @@ target_link_libraries(
         KPim6::Libkdepim
         KF6::Syndication
         KF6::Codecs
-        KF6::JobWidgets
         KF6::KIOWidgets
         KF6::StatusNotifierItem
         akregatorinterfaces
@@ -255,7 +254,6 @@ target_link_libraries(
         KPim6::GrantleeTheme
         KF6::KIOGui
         KPim6::MessageViewer
-        Qt::PrintSupport
         KPim6::WebEngineViewer
         KF6::TextAddonsWidgets
 )
@@ -397,11 +395,8 @@ target_link_libraries(
     KPim6::MessageViewer
     KF6::Parts
     KF6::Notifications
-    Qt::WebEngineWidgets
     KPim6::WebEngineViewer
     KF6::KIOGui
-    KF6::Completion
-    KF6::JobWidgets
     KF6::TextUtils
     KF6::TextAddonsWidgets
 )

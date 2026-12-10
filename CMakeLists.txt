@@ -127,8 +127,6 @@ find_package(
     REQUIRED
         Widgets
         Test
-        WebEngineWidgets
-        PrintSupport
 )
 # Find KF6 package
 find_package(KF6I18n ${KF_MIN_VERSION} REQUIRED)

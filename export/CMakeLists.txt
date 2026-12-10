@@ -12,7 +12,6 @@ target_link_libraries(
     KF6::Syndication
     akregatorprivate
     KF6::I18n
-    KF6::CoreAddons
 )
 
 install(
