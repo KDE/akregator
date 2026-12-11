@@ -15,9 +15,9 @@ endif()
 # Update it for each release
 set(AKREGATOR_RELEASE_VERSION_DATE "27.03.10") # yy.MM.dd
 
-set(KF_MIN_VERSION "6.30.0")
+set(KF_MIN_VERSION "6.31.0")
 set(RELEASE_SERVICE_VERSION "27.03.40")
-set(QT_REQUIRED_VERSION "6.9.0")
+set(QT_REQUIRED_VERSION "6.10.0")
 
 # Use true if stable version => we will check specific version
 set(AKREGATOR_STABLE_VERSION false)
