@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akregator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -1675,17 +1675,17 @@ msgstr "Import qilingan jild"
 msgid "The feed to be listed was already removed."
 msgstr "Röyxatga olinadigan tasma allaqaçon olib taşlangan."
 
-#: src/articlelistview.cpp:164 src/subscription/subscriptionlistview.cpp:181
+#: src/articlelistview.cpp:158 src/subscription/subscriptionlistview.cpp:181
 #, kde-format
 msgid "Columns"
 msgstr "Ustunlar"
 
-#: src/articlelistview.cpp:222
+#: src/articlelistview.cpp:216
 #, kde-format
 msgid "No result found"
 msgstr "Heç qanday natija topilmadi"
 
-#: src/articlelistview.cpp:384
+#: src/articlelistview.cpp:378
 #, kde-format
 msgid ""
 "<h2>Article list</h2>Here you can browse articles from the currently "
@@ -2467,24 +2467,24 @@ msgstr "Tasmani öqib bölmadi (nomaʼlum format)"
 msgid "Could not read feed (invalid feed)"
 msgstr "Tasmani öqib bölmadi (yaroqsiz tasma)"
 
-#: src/subscription/subscriptionlistmodel.cpp:269
+#: src/subscription/subscriptionlistmodel.cpp:255
 #, kde-format
 msgid "Could not fetch feed: %1"
 msgstr "Tasmani olib bölmadi: %1"
 
-#: src/subscription/subscriptionlistmodel.cpp:318
+#: src/subscription/subscriptionlistmodel.cpp:304
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Feeds"
 msgstr "Tasmalar"
 
-#: src/subscription/subscriptionlistmodel.cpp:320
+#: src/subscription/subscriptionlistmodel.cpp:306
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Unread"
 msgstr "Öqilmagan"
 
-#: src/subscription/subscriptionlistmodel.cpp:322
+#: src/subscription/subscriptionlistmodel.cpp:308
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Total"

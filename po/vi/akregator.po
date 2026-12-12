@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2012-07-09 22:08+0800\n"
 "Last-Translator: Lê Hoàng Phương <herophuong93@gmail.com>\n"
 "Language-Team: Vietnamese <kde-i18n-vi@kde.org>\n"
@@ -1733,17 +1733,17 @@ msgstr "Thư mục đã nhập"
 msgid "The feed to be listed was already removed."
 msgstr "Nguồn tin sẽ liệt kê đã bị gỡ bỏ rồi."
 
-#: src/articlelistview.cpp:164 src/subscription/subscriptionlistview.cpp:181
+#: src/articlelistview.cpp:158 src/subscription/subscriptionlistview.cpp:181
 #, kde-format
 msgid "Columns"
 msgstr "Cột"
 
-#: src/articlelistview.cpp:222
+#: src/articlelistview.cpp:216
 #, kde-format
 msgid "No result found"
 msgstr ""
 
-#: src/articlelistview.cpp:384
+#: src/articlelistview.cpp:378
 #, fuzzy, kde-format
 #| msgid ""
 #| "<h2>Article list</h2>Here you can browse articles from the currently "
@@ -2550,24 +2550,24 @@ msgstr "Không thể đọc nguồn tin (không rõ định dạng)"
 msgid "Could not read feed (invalid feed)"
 msgstr "Không thể đọc nguồn tin (nguồn tin không hợp lệ)"
 
-#: src/subscription/subscriptionlistmodel.cpp:269
+#: src/subscription/subscriptionlistmodel.cpp:255
 #, kde-format
 msgid "Could not fetch feed: %1"
 msgstr "Không thể lấy tin: %1"
 
-#: src/subscription/subscriptionlistmodel.cpp:318
+#: src/subscription/subscriptionlistmodel.cpp:304
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Feeds"
 msgstr "Nguồn tin"
 
-#: src/subscription/subscriptionlistmodel.cpp:320
+#: src/subscription/subscriptionlistmodel.cpp:306
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Unread"
 msgstr "Chưa đọc"
 
-#: src/subscription/subscriptionlistmodel.cpp:322
+#: src/subscription/subscriptionlistmodel.cpp:308
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Total"

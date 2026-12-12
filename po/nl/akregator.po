@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akregator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2026-10-27 11:51+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -1736,12 +1736,12 @@ msgstr "Geïmporteerde map"
 msgid "The feed to be listed was already removed."
 msgstr "De te tonen feed was al verwijderd."
 
-#: src/articlelistview.cpp:164 src/subscription/subscriptionlistview.cpp:181
+#: src/articlelistview.cpp:158 src/subscription/subscriptionlistview.cpp:181
 #, kde-format
 msgid "Columns"
 msgstr "Kolommen"
 
-#: src/articlelistview.cpp:222
+#: src/articlelistview.cpp:216
 #, kde-format
 msgid "No result found"
 msgstr "Geen resultaat gevonden"
@@ -1750,7 +1750,7 @@ msgstr "Geen resultaat gevonden"
 # zou tussen enkele aanhalingstekens kunnen? ===> 'te bewaren' artikelen
 # \" toegevoegd ik naam aan dat ook hier \\ staat voor volgende teken letterlijk nemen? net als in shellscripts?
 # tekst letterlijk vertaald. dan kom ik qua regels ook uit.
-#: src/articlelistview.cpp:384
+#: src/articlelistview.cpp:378
 #, kde-format
 msgid ""
 "<h2>Article list</h2>Here you can browse articles from the currently "
@@ -2538,24 +2538,24 @@ msgstr "Kon feed niet lezen (onbekend formaat)"
 msgid "Could not read feed (invalid feed)"
 msgstr "Kon feed niet lezen (ongeldige feed)"
 
-#: src/subscription/subscriptionlistmodel.cpp:269
+#: src/subscription/subscriptionlistmodel.cpp:255
 #, kde-format
 msgid "Could not fetch feed: %1"
 msgstr "Kon feed %1 niet ophalen"
 
-#: src/subscription/subscriptionlistmodel.cpp:318
+#: src/subscription/subscriptionlistmodel.cpp:304
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Feeds"
 msgstr "Feeds"
 
-#: src/subscription/subscriptionlistmodel.cpp:320
+#: src/subscription/subscriptionlistmodel.cpp:306
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Unread"
 msgstr "Ongelezen"
 
-#: src/subscription/subscriptionlistmodel.cpp:322
+#: src/subscription/subscriptionlistmodel.cpp:308
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Total"

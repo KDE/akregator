@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akregator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2020-06-13 19:12+0300\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -1731,17 +1731,17 @@ msgstr "Imporditud kataloog"
 msgid "The feed to be listed was already removed."
 msgstr "Soovitud uudistevoog on juba eemaldatud."
 
-#: src/articlelistview.cpp:164 src/subscription/subscriptionlistview.cpp:181
+#: src/articlelistview.cpp:158 src/subscription/subscriptionlistview.cpp:181
 #, kde-format
 msgid "Columns"
 msgstr "Veerud"
 
-#: src/articlelistview.cpp:222
+#: src/articlelistview.cpp:216
 #, kde-format
 msgid "No result found"
 msgstr "Tulemusi ei leitud"
 
-#: src/articlelistview.cpp:384
+#: src/articlelistview.cpp:378
 #, fuzzy, kde-format
 #| msgid ""
 #| "<h2>Article list</h2>Here you can browse articles from the currently "
@@ -2547,24 +2547,24 @@ msgstr "Uudistevoo lugemine nurjus (tundmatu vorming)"
 msgid "Could not read feed (invalid feed)"
 msgstr "Uudistevoo lugemine nurjus (vigane uudistevoog)"
 
-#: src/subscription/subscriptionlistmodel.cpp:269
+#: src/subscription/subscriptionlistmodel.cpp:255
 #, kde-format
 msgid "Could not fetch feed: %1"
 msgstr "Uudistevoo tõmbamine nurjus: %1"
 
-#: src/subscription/subscriptionlistmodel.cpp:318
+#: src/subscription/subscriptionlistmodel.cpp:304
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Feeds"
 msgstr "Uudistevood"
 
-#: src/subscription/subscriptionlistmodel.cpp:320
+#: src/subscription/subscriptionlistmodel.cpp:306
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Unread"
 msgstr "Lugemata"
 
-#: src/subscription/subscriptionlistmodel.cpp:322
+#: src/subscription/subscriptionlistmodel.cpp:308
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Total"

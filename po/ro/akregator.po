@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akregator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2025-10-20 10:47+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -1725,17 +1725,17 @@ msgstr "Dosar importat"
 msgid "The feed to be listed was already removed."
 msgstr "Fluxul de afișat a fost eliminat deja."
 
-#: src/articlelistview.cpp:164 src/subscription/subscriptionlistview.cpp:181
+#: src/articlelistview.cpp:158 src/subscription/subscriptionlistview.cpp:181
 #, kde-format
 msgid "Columns"
 msgstr "Coloane"
 
-#: src/articlelistview.cpp:222
+#: src/articlelistview.cpp:216
 #, kde-format
 msgid "No result found"
 msgstr ""
 
-#: src/articlelistview.cpp:384
+#: src/articlelistview.cpp:378
 #, kde-format
 msgid ""
 "<h2>Article list</h2>Here you can browse articles from the currently "
@@ -2513,24 +2513,24 @@ msgstr "Imposibil de citit fluxul (format necunoscut)"
 msgid "Could not read feed (invalid feed)"
 msgstr "Imposibil de citit fluxul (flux nevalid)"
 
-#: src/subscription/subscriptionlistmodel.cpp:269
+#: src/subscription/subscriptionlistmodel.cpp:255
 #, kde-format
 msgid "Could not fetch feed: %1"
 msgstr "Imposibil de preluat fluxul: %1"
 
-#: src/subscription/subscriptionlistmodel.cpp:318
+#: src/subscription/subscriptionlistmodel.cpp:304
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Feeds"
 msgstr "Fluxuri"
 
-#: src/subscription/subscriptionlistmodel.cpp:320
+#: src/subscription/subscriptionlistmodel.cpp:306
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Unread"
 msgstr "Necitite"
 
-#: src/subscription/subscriptionlistmodel.cpp:322
+#: src/subscription/subscriptionlistmodel.cpp:308
 #, kde-format
 msgctxt "Feedlist's column header"
 msgid "Total"
