@@ -15,6 +15,7 @@ Dependencies:
     'pim/pimcommon': '@same'
     'libraries/ktextaddons': '@latest-kf6'
     'third-party/qtkeychain': '@latest-kf6'
+    'frameworks/knotifyconfig': '@latest-kf6'
 
  - 'on': ['Linux', 'FreeBSD']
    'require':
