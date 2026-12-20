@@ -253,3 +253,5 @@ void MinifluxPlugin::deleteApiToken(const QString &accountName)
 }
 
 #include "minifluxplugin.moc"
+
+#include "moc_minifluxplugin.cpp"

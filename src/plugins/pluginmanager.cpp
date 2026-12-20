@@ -50,3 +50,5 @@ QList<AccountPlugin *> PluginManager::accountPlugins() const
 {
     return m_accountPlugins;
 }
+
+#include "moc_pluginmanager.cpp"
