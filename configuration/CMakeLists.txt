@@ -23,6 +23,14 @@ target_link_libraries(
     KF6::KCMUtils
     KF6::I18n
 )
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        akregator_config_general
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 install(TARGETS akregator_config_general DESTINATION ${KDE_INSTALL_PLUGINDIR}/pim6/kcms/akregator)
 
@@ -62,6 +70,14 @@ target_link_libraries(
     KF6::I18n
     KF6::WidgetsAddons
 )
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        akregator_config_accounts
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 install(TARGETS akregator_config_accounts DESTINATION ${KDE_INSTALL_PLUGINDIR}/pim6/kcms/akregator)
 
@@ -83,6 +99,14 @@ target_link_libraries(
     KF6::KCMUtils
     KF6::I18n
 )
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        akregator_config_appearance
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 install(TARGETS akregator_config_appearance DESTINATION ${KDE_INSTALL_PLUGINDIR}/pim6/kcms/akregator)
 
@@ -104,6 +128,14 @@ target_link_libraries(
     akregatorinterfaces
     KF6::I18n
 )
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        akregator_config_archive
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 install(TARGETS akregator_config_archive DESTINATION ${KDE_INSTALL_PLUGINDIR}/pim6/kcms/akregator)
 
 ########### next target ###############
@@ -124,6 +156,14 @@ target_link_libraries(
     KF6::KCMUtils
     KF6::I18n
 )
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        akregator_config_browser
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 install(TARGETS akregator_config_browser DESTINATION ${KDE_INSTALL_PLUGINDIR}/pim6/kcms/akregator)
 
@@ -209,6 +249,14 @@ if(TARGET KF6::UserFeedbackWidgets)
         KF6::I18n
         KF6::UserFeedbackWidgets
     )
+    if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+        set_target_properties(
+            akregator_config_userfeedback
+            PROPERTIES
+                UNITY_BUILD
+                    ON
+        )
+    endif()
 
     install(TARGETS akregator_config_userfeedback DESTINATION ${KDE_INSTALL_PLUGINDIR}/pim6/kcms/akregator)
 endif()

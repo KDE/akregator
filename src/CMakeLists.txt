@@ -57,6 +57,14 @@ target_link_libraries(
     KPim6::PimCommon
     KF6::Syndication
 )
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        akregator
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 if(TARGET KF6::IconThemes)
     target_link_libraries(akregator KF6::IconThemes)
 endif()

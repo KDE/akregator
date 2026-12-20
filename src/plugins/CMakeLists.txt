@@ -33,6 +33,14 @@ target_link_libraries(
     KF6::WidgetsAddons
     Qt::Widgets
 )
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        akregatorplugins
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 target_include_directories(akregatorplugins PUBLIC "$<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}>")
 

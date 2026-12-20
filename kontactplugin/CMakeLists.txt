@@ -20,6 +20,14 @@ target_link_libraries(
     KPim6::KontactInterface
     Qt::DBus
 )
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        kontact_akregatorplugin
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 ########### install files ###############
 

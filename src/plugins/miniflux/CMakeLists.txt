@@ -62,5 +62,13 @@ target_link_libraries(
         KF6::Syndication
         qt6keychain
 )
+if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
+    set_target_properties(
+        akregator_miniflux_plugin
+        PROPERTIES
+            UNITY_BUILD
+                ON
+    )
+endif()
 
 install(TARGETS akregator_miniflux_plugin DESTINATION ${KDE_INSTALL_PLUGINDIR}/pim6/akregator/accountplugins)
