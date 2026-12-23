@@ -7,13 +7,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: akregator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 01:04+0000\n"
-"PO-Revision-Date: 2026-10-16 14:02+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -102,7 +103,7 @@ msgid ""
 "configure dialog)."
 msgstr ""
 "<b>Piezīme:</b> drošības nolūkos ārējas atsauces ir bloķētas (skatīt "
-"konfigurācijas lodziņu)."
+"konfigurācijas dialoglodziņu)."
 
 #: configuration/akregator_config_accounts.cpp:40
 #, kde-format
@@ -126,7 +127,7 @@ msgstr "Pievienot…"
 #, kde-format
 msgctxt "@action:button"
 msgid "Modify…"
-msgstr "Rediģēt..."
+msgstr "Mainīt…"
 
 #: configuration/akregator_config_accounts.cpp:48
 #, kde-format
@@ -142,8 +143,8 @@ msgid ""
 "credentials; the server is not affected."
 msgstr ""
 "Vai tiešām vēlaties noņemt kontu „%1“?\n"
-"Šī darbība no plūsmas izņems kontu mapi un dzēsīs visus tajā saglabātos "
-"ierakstīšanās datus. Serveris netiks ietekmēts."
+"Šī darbība izņems konta mapi no plūsmu koka un dzēsīs tā saglabātos "
+"pieteikšanās datus. Serveris netiks ietekmēts."
 
 #: configuration/akregator_config_accounts.cpp:139
 #, kde-format
@@ -157,17 +158,17 @@ msgctxt "Limit feed archive size to:"
 msgid "%v article"
 msgid_plural "%v articles"
 msgstr[0] "%v rakstam"
-msgstr[1] "v% rakstiem"
-msgstr[2] "v% rakstiem"
+msgstr[1] "%v rakstiem"
+msgstr[2] "%v rakstiem"
 
 #: configuration/akregator_config_archive.cpp:38
 #, kde-format
 msgctxt "Delete articles older than:"
 msgid "%v day"
 msgid_plural "%v days"
-msgstr[0] "v% dienu"
-msgstr[1] "v% dienām"
-msgstr[2] "v% dienām"
+msgstr[0] "%v dienu"
+msgstr[1] "%v dienām"
+msgstr[2] "%v dienām"
 
 #: configuration/akregator_config_general.cpp:32
 #, kde-format
@@ -180,16 +181,16 @@ msgstr[2] " minūšu"
 #: configuration/akregatorconfigurepluginlistwidget.cpp:57
 #, kde-format
 msgid "Webengine Plugins"
-msgstr "Tīmekļa dziņa spraudņi"
+msgstr "Tīmekļa dzinēja spraudņi"
 
 #: configuration/settings_advanced.cpp:20
 #, kde-format
 msgctxt "Mark selected article read after"
 msgid "%v second"
 msgid_plural "%v seconds"
-msgstr[0] "v% sekundes"
-msgstr[1] "v% sekundēm"
-msgstr[2] "v% sekundēm"
+msgstr[0] "%v sekundes"
+msgstr[1] "%v sekundēm"
+msgstr[2] "%v sekundēm"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: configuration/ui/settings_advancedbase.ui:30
@@ -225,7 +226,7 @@ msgstr "Nelasīti raksti:"
 #: configuration/ui/settings_appearance.ui:76
 #, kde-format
 msgid "New articles:"
-msgstr "Jauni raksti"
+msgstr "Jauni raksti:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_UseCustomColors)
 #: configuration/ui/settings_appearance.ui:98
@@ -311,7 +312,7 @@ msgstr "Iero&bežot plūsmu arhīva izmēru līdz:"
 #: configuration/ui/settings_archive.ui:100
 #, kde-format
 msgid "Delete articles older than: "
-msgstr "Dzēsta rakstus, kas ir vecāki par:"
+msgstr "Dzēst rakstus, kas ir vecāki par: "
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_DoNotExpireImportantArticles)
 #: configuration/ui/settings_archive.ui:138
@@ -469,7 +470,7 @@ msgstr "Slēpt plūsmas bez nelasītiem rakstiem"
 #: configuration/ui/settings_general.ui:57
 #, kde-format
 msgid "Lock feeds in place"
-msgstr "Slēgt plūsmu novietojumu"
+msgstr "Fiksēt plūsmu novietojumu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutoExpandFolders)
 #. i18n: ectx: whatsthis, entry, group (View)
@@ -488,7 +489,7 @@ msgstr "Atlasiet, ja vēlaties saņemt paziņojumus par jauniem rakstiem."
 #: configuration/ui/settings_general.ui:77
 #, kde-format
 msgid "Use &notifications for all feeds"
-msgstr "Atļaut &paziņojumus no visām plūsmām"
+msgstr "Izmantot &paziņojumus visām plūsmām"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_DisableSaveAsNotification)
 #: configuration/ui/settings_general.ui:84
@@ -518,19 +519,19 @@ msgstr "Ieslēgt „Plasma“ aktivitāšu integrāciju"
 #: configuration/ui/settings_general.ui:167
 #, kde-format
 msgid "Startup"
-msgstr "Ieslēgšana"
+msgstr "Palaišana"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_MarkAllFeedsReadOnStartup)
 #: configuration/ui/settings_general.ui:173
 #, kde-format
 msgid "Mark &all feeds as read on startup"
-msgstr "Atzīmēt &visas plūsmas kā izlasītas, ieslēdzet „Akregator“"
+msgstr "Atzīmēt &visas plūsmas kā lasītas, palaižot „Akregator“"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_FetchOnStartup)
 #: configuration/ui/settings_general.ui:180
 #, kde-format
 msgid "Fetch all fee&ds on startup"
-msgstr "Ielādēt visas &plūsmas, ieslēdzot „Akregator“."
+msgstr "Ielādēt visas &plūsmas, palaižot „Akregator“"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: configuration/ui/settings_general.ui:190
@@ -565,7 +566,7 @@ msgstr ""
 #: export/akregatorstorageexporter.cpp:275
 #, kde-format
 msgid "Akregator Export for %1"
-msgstr "„Akregator“ eksportēt „%1“"
+msgstr "„Akregator“ eksports: %1"
 
 #. i18n: ectx: whatsthis, entry, group (View)
 #: interfaces/akregator.kcfg:10
@@ -577,13 +578,13 @@ msgstr "Paslēpt plūsmas bez nelasītiem rakstiem"
 #: interfaces/akregator.kcfg:21
 #, kde-format
 msgid "Prevent feeds from being moved in the list"
-msgstr "Novērst plūsmu ievietošanu sarakstā"
+msgstr "Novērst plūsmu pārvietošanu sarakstā"
 
 #. i18n: ectx: whatsthis, entry, group (View)
 #: interfaces/akregator.kcfg:22
 #, kde-format
 msgid "Locks feeds where they are"
-msgstr "Slēgt plūsmu novietojumu"
+msgstr "Fiksē plūsmu novietojumu"
 
 #. i18n: ectx: label, entry, group (View)
 #: interfaces/akregator.kcfg:26
@@ -637,7 +638,7 @@ msgstr "Skata režīms"
 #: interfaces/akregator.kcfg:46
 #, kde-format
 msgid "Article display mode."
-msgstr "Raksta attēlošanas režīms"
+msgstr "Raksta attēlošanas režīms."
 
 #. i18n: ectx: label, entry, group (View)
 #: interfaces/akregator.kcfg:50
@@ -649,19 +650,19 @@ msgstr "Pirmā sadalītāja izmēri"
 #: interfaces/akregator.kcfg:51
 #, kde-format
 msgid "First (usually vertical) splitter widget sizes."
-msgstr "Pirmā (parasti vertikālā) sadalītāja logdaļas izmērs."
+msgstr "Pirmā (parasti vertikālā) sadalītāja logrīka izmēri."
 
 #. i18n: ectx: label, entry, group (View)
 #: interfaces/akregator.kcfg:55
 #, kde-format
 msgid "Sizes for second splitter"
-msgstr "Otrā sadalītāja izmērs"
+msgstr "Otrā sadalītāja izmēri"
 
 #. i18n: ectx: whatsthis, entry, group (View)
 #: interfaces/akregator.kcfg:56
 #, kde-format
 msgid "Second (usually horizontal) splitter widget sizes."
-msgstr "Otrā (parasti horizontālā) sadalītāja logdaļas izmērs."
+msgstr "Otrā (parasti horizontālā) sadalītāja logrīka izmēri."
 
 #. i18n: ectx: label, entry, group (Archive)
 #: interfaces/akregator.kcfg:97
@@ -802,25 +803,25 @@ msgstr ""
 #: interfaces/akregator.kcfg:152
 #, kde-format
 msgid "Fetch on startup"
-msgstr "Ielādēt ieslēdzot"
+msgstr "Ielādēt palaižot"
 
 #. i18n: ectx: whatsthis, entry, group (General)
 #: interfaces/akregator.kcfg:153
 #, kde-format
 msgid "Fetch feedlist on startup."
-msgstr "Ielādēt plūsmu sarakstu, ieslēdzot „Akregator“."
+msgstr "Ielādēt plūsmu sarakstu, palaižot „Akregator“."
 
 #. i18n: ectx: label, entry, group (General)
 #: interfaces/akregator.kcfg:157
 #, kde-format
 msgid "Mark all feeds as read on startup"
-msgstr "Ieslēdzot „Akregator“, atzīmēt visas plūsmas kā izlasītas"
+msgstr "Palaižot „Akregator“, atzīmēt visas plūsmas kā lasītas"
 
 #. i18n: ectx: whatsthis, entry, group (General)
 #: interfaces/akregator.kcfg:158
 #, kde-format
 msgid "Mark all feeds as read on startup."
-msgstr "Ieslēdzot „Akregator“, atzīmēt visas plūsmas kā izlasītas."
+msgstr "Palaižot „Akregator“, atzīmēt visas plūsmas kā lasītas."
 
 #. i18n: ectx: label, entry, group (General)
 #: interfaces/akregator.kcfg:162
@@ -850,19 +851,19 @@ msgstr "Automātiskās ielādēšanas periods minūtēs."
 #: interfaces/akregator.kcfg:172
 #, kde-format
 msgid "Use notifications"
-msgstr "Atļaut paziņojumus."
+msgstr "Izmantot paziņojumus"
 
 #. i18n: ectx: whatsthis, entry, group (General)
 #: interfaces/akregator.kcfg:173
 #, kde-format
 msgid "Specifies if the balloon notifications are used or not."
-msgstr "Norāda, vai ir atļauti ikonu joslas paziņojumi."
+msgstr "Norāda, vai tiek izmantoti uznirstošie paziņojumi."
 
 #. i18n: ectx: label, entry, group (General)
 #: interfaces/akregator.kcfg:177
 #, kde-format
 msgid "Show tray icon"
-msgstr "Rādīt ikonu ikonu joslā."
+msgstr "Rādīt ikonu sistēmas ikonu joslā"
 
 #. i18n: ectx: whatsthis, entry, group (General)
 #: interfaces/akregator.kcfg:178
@@ -886,13 +887,13 @@ msgstr "Nosaka, vai uzdevumu joslā rādīt nelasīto rakstu skaitu."
 #: interfaces/akregator.kcfg:196
 #, kde-format
 msgid "Enabled Plasma Activity"
-msgstr "Ieslēgt „Plasma“ aktivitātes"
+msgstr "Ieslēgt „Plasma“ aktivitāšu integrāciju"
 
 #. i18n: ectx: whatsthis, entry, group (Browser)
 #: interfaces/akregator.kcfg:208
 #, kde-format
 msgid "Always show the tab bar, even when only one tab is open"
-msgstr "Vienmēr rādīt ciļņu joslu arī tad, ja tajā ir tikai viens cilnis."
+msgstr "Vienmēr rādīt ciļņu joslu arī tad, ja ir atvērta tikai viena cilne"
 
 #. i18n: ectx: label, entry, group (Browser)
 #: interfaces/akregator.kcfg:212
@@ -969,14 +970,15 @@ msgstr "Arhivēšanas aizmugursistēma"
 #: interfaces/akregator.kcfg:274
 #, kde-format
 msgid "Whether to delay before marking an article as read upon selecting it."
-msgstr "Atzīmēt rakstu kā lasītu pēc atvēršanas paejot noteiktam laikam."
+msgstr "Vai aizkavēt raksta atzīmēšanu kā lasītu pēc tā atlasīšanas."
 
 #. i18n: ectx: whatsthis, entry (MarkReadDelay), group (Advanced)
 #: interfaces/akregator.kcfg:278
 #, kde-format
 msgid ""
 "Configurable delay between selecting an article and it being marked as read."
-msgstr "Laiks starp raksta atvēršanu un atzīmēšanu par lasītu."
+msgstr ""
+"Konfigurējams laiks starp raksta atlasīšanu un tā atzīmēšanu kā lasītu."
 
 #. i18n: ectx: whatsthis, entry, group (Advanced)
 #: interfaces/akregator.kcfg:282
@@ -1009,7 +1011,7 @@ msgstr "Izveidot jaunu plūsmu"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "You will be presented with a dialog where you can add a new feed."
-msgstr "Atvērsies lodziņš, kurā varēsiet pievienot jaunu plūsmu."
+msgstr "Atvērsies dialoglodziņš, kurā varēsiet pievienot jaunu plūsmu."
 
 #: src/aboutdata.cpp:23
 #, kde-format
@@ -1127,7 +1129,7 @@ msgstr "Eckhart Woerner"
 #: src/aboutdata.cpp:40
 #, kde-format
 msgid "Bug tracker management, Usability improvements"
-msgstr "Atkļūdošana, uzlabojumi"
+msgstr "Kļūdu sekotāja pārvaldība, lietojamības uzlabojumi"
 
 #: src/aboutdata.cpp:41
 #, kde-format
@@ -1138,7 +1140,7 @@ msgstr "Heinrich Wendel"
 #: src/aboutdata.cpp:41
 #, kde-format
 msgid "Tons of bug fixes"
-msgstr "Kļūdu labojumi"
+msgstr "Daudzi kļūdu labojumi"
 
 #: src/aboutdata.cpp:42
 #, kde-format
@@ -1149,7 +1151,7 @@ msgstr "Eike Hein"
 #: src/aboutdata.cpp:42
 #, kde-format
 msgid "‘Delayed mark as read’ feature"
-msgstr "„Aizkavēta atzīmēšana, ka lasīts“ funkcija"
+msgstr "Funkcija „Aizkavēta atzīmēšana kā lasītu“"
 
 #: src/aboutdata.cpp:43
 #, kde-format
@@ -1182,7 +1184,7 @@ msgstr "Philipp Droessler"
 #: src/aboutdata.cpp:45
 #, kde-format
 msgid "Gentoo Ebuild"
-msgstr "„Ebuild“ datne priekš „Gentoo“"
+msgstr "„Gentoo“ ebuild"
 
 #: src/actions/actionmanagerimpl.cpp:70 src/actions/actionmanagerimpl.cpp:300
 #, kde-format
@@ -1238,7 +1240,7 @@ msgstr "&Eksportēt plūsmas…"
 #, kde-format
 msgctxt "@action"
 msgid "Add Online Account…"
-msgstr "Pievienot tiešsaistes konu…"
+msgstr "Pievienot tiešsaistes kontu…"
 
 #: src/actions/actionmanagerimpl.cpp:213
 #, kde-format
@@ -1437,7 +1439,7 @@ msgstr "Nākamā n&elasītā plūsma"
 #: src/actions/actionmanagerimpl.cpp:529
 #, kde-format
 msgid "Prev&ious Unread Feed"
-msgstr "Iepr&iekšējā neizlasītā plūsma"
+msgstr "Iepr&iekšējā nelasītā plūsma"
 
 #: src/actions/actionmanagerimpl.cpp:534
 #, kde-format
@@ -1472,12 +1474,12 @@ msgstr "Pārvietoties kokā lejup"
 #: src/actions/actionmanagerimpl.cpp:565
 #, kde-format
 msgid "Hide Read Feeds"
-msgstr "Nākamā n&elasītā plūsma"
+msgstr "Slēpt lasītās plūsmas"
 
 #: src/actions/actionmanagerimpl.cpp:571
 #, kde-format
 msgid "Lock Feeds In Place"
-msgstr "Slēgt plūsmu novietojumu"
+msgstr "Fiksēt plūsmu novietojumu"
 
 #: src/actions/actionmanagerimpl.cpp:577
 #, kde-format
@@ -1513,7 +1515,7 @@ msgstr "Izrunāt tekstu"
 #: src/actions/actionmanagerimpl.cpp:623
 #, kde-format
 msgid "&Find in Message…"
-msgstr "&Atrast ziņā"
+msgstr "&Meklēt vēstulē…"
 
 #: src/actions/actionmanagerimpl.cpp:630
 #, kde-format
@@ -1540,7 +1542,7 @@ msgstr "A&tvērt saiti jaunā cilnē"
 #: src/actions/actions.cpp:28
 #, kde-format
 msgid "Open Link in External &Browser"
-msgstr "Atver saiti &pārlūkā"
+msgstr "Atvērt saiti ārējā &pārlūkā"
 
 #: src/addfeeddialog.cpp:52
 #, kde-format
@@ -1556,7 +1558,7 @@ msgstr "Lejupielādē %1"
 #: src/addfeeddialog.cpp:118
 #, kde-format
 msgid "Feed not found from %1."
-msgstr "%1 plūsma nav atrasta."
+msgstr "Plūsma vietnē %1 nav atrasta."
 
 #: src/addfeeddialog.cpp:124
 #, kde-format
@@ -1584,13 +1586,13 @@ msgstr "Grupas nosaukums"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Hide main window on startup"
-msgstr "Ieslēdzot slēpt galveno logu"
+msgstr "Palaižot slēpt galveno logu"
 
 #: src/akregator_options.h:31
 #, kde-format
 msgctxt "@info:shell"
 msgid "Lists the available options for user feedback"
-msgstr "Uzskaita visas pieejamās lietotāja atsauksmju opcijas"
+msgstr "Uzskaita pieejamās lietotāja atsauksmju opcijas"
 
 #: src/akregator_part.cpp:82
 #, kde-format
@@ -1623,8 +1625,8 @@ msgid ""
 "Access denied: Cannot save feed list to <b>%1</b>. Please check your "
 "permissions."
 msgstr ""
-"Pieeja liegta. Nevar saglabāt plūsmu sarakstu  <b>%1</b>. Pārliecinieties, "
-"ka jums ir nepieciešamās pieejas tiesības."
+"Piekļuve liegta: nevar saglabāt plūsmu sarakstu <b>%1</b>. Pārbaudiet savas "
+"atļaujas."
 
 #: src/akregator_part.cpp:427 src/akregator_part.cpp:480
 #, kde-format
@@ -1649,8 +1651,8 @@ msgid ""
 "The file %1 could not be read, check if it exists or if it is readable for "
 "the current user."
 msgstr ""
-"Nevar nolasīt datni „%1“, pārliecinieties, ka tā pastāv un tai ir lasīšanas "
-"tiesības."
+"Nevar nolasīt datni „%1“ — pārbaudiet, vai tā pastāv un vai pašreizējam "
+"lietotājam ir tiesības to lasīt."
 
 #: src/akregator_part.cpp:468 src/command/loadfeedlistcommand.cpp:143
 #, kde-format
@@ -1662,13 +1664,12 @@ msgstr "Lasīšanas kļūda"
 #, kde-format
 msgid "Access denied: cannot write to file %1. Please check your permissions."
 msgstr ""
-"Pieeja liegta: nevar ierakstīt datnē „%1“. Pārliecinieties, ka jums ir "
-"rakstīšanas tiesības."
+"Piekļuve liegta: nevar ierakstīt datnē „%1“. Pārbaudiet savas atļaujas."
 
 #: src/akregator_part.cpp:497 src/akregator_part.cpp:506
 #, kde-format
 msgid "OPML Outlines (%1);;All Files (*)"
-msgstr "OPML iezīmes (%1);;Visas datnes (*)"
+msgstr "OPML struktūras (%1);;Visas datnes (*)"
 
 #: src/akregator_part.cpp:634
 #, kde-format
@@ -1678,7 +1679,7 @@ msgstr "Importēta mape"
 #: src/articlejobs.cpp:182
 #, kde-format
 msgid "The feed to be listed was already removed."
-msgstr "Uzskaitāmā plūsma jau ir noņemta."
+msgstr "Rādāmā plūsma jau ir noņemta."
 
 #: src/articlelistview.cpp:158 src/subscription/subscriptionlistview.cpp:181
 #, kde-format
@@ -1699,10 +1700,10 @@ msgid ""
 "view the web page of the article, you can open the article internally in a "
 "tab or in an external browser window."
 msgstr ""
-"<h2>Rakstu saraksts</h2>Varat pārlūkot un kārtot rakstus no atlasītās "
-"plūsmas. Ar peles labās pogas izvēlnes palīdzību varat atzīmēt rakstus kā "
-"pastāvīgi rādāmus („Atzīmēt kā svarīgus“) vai dzēst tos. Rakstu tīmekļa "
-"vietnes varat atvērt atsevišķā cilnē vai ārējā interneta pārlūkprogrammā."
+"<h2>Rakstu saraksts</h2>Šeit varat pārlūkot pašlaik atlasītās plūsmas "
+"rakstus. Ar peles labās pogas izvēlni rakstus var arī pārvaldīt — atzīmēt kā "
+"paturamus („Atzīmēt kā svarīgu“) vai dzēst. Raksta tīmekļa lapu varat atvērt "
+"cilnē vai ārējā pārlūka logā."
 
 #: src/articlemodel.cpp:77
 #, kde-format
@@ -1743,7 +1744,7 @@ msgstr "Saturs"
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:145
 #, kde-format
 msgid "Akregator is a KDE news feed reader."
-msgstr "„Akregator“ ir KDE plūsmu lasītājs"
+msgstr "„Akregator“ ir KDE ziņu plūsmu lasītājs."
 
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:189
 #, kde-format
@@ -1801,7 +1802,7 @@ msgstr "Izslēgt ievada lapu"
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:416
 #, kde-format
 msgid "This web site is a malware, do you want to continue to show it?"
-msgstr "Šīs tīmekļa vietne satur ļaunatūru, vai vēlaties turpināt to rādīt?"
+msgstr "Šī tīmekļa vietne satur ļaunatūru. Vai vēlaties turpināt to rādīt?"
 
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:417
 #, kde-format
@@ -1819,12 +1820,12 @@ msgstr "Tīkls nedarbojas."
 #, kde-format
 msgctxt "@title:window"
 msgid "Check Phishing Url"
-msgstr "Pārbaude pikšķerēšanas URL"
+msgstr "Pārbaudīt pikšķerēšanas URL"
 
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:432
 #, kde-format
 msgid "The url %1 is not valid."
-msgstr "URL „%1“ nav derīga."
+msgstr "URL „%1“ nav derīgs."
 
 #: src/command/createfoldercommand.cpp:47
 #, kde-format
@@ -1865,7 +1866,7 @@ msgstr "<qt>Vai tiešām dzēst šo plūsmu?</qt>"
 #: src/command/deletesubscriptioncommand.cpp:65
 #, kde-format
 msgid "<qt>Are you sure you want to delete feed <b>%1</b>?</qt>"
-msgstr "<qt>Vai tiešam dzēst plūsmu <b>%1</b>?</qt>"
+msgstr "<qt>Vai tiešām dzēst plūsmu <b>%1</b>?</qt>"
 
 #: src/command/deletesubscriptioncommand.cpp:70
 #, kde-format
@@ -1894,8 +1895,8 @@ msgid ""
 "<qt>The standard feed list is corrupted (invalid OPML). A backup was created:"
 "<p><b>%1</b></p></qt>"
 msgstr ""
-"<qt>Standarta plūsmu saraksts ir sabojāts (kļūdains OPML). Izveidota "
-"dublējumkopija:<p><b>%1</b></p></qt>"
+"<qt>Standarta plūsmu saraksts ir bojāts (nederīgs OPML). Izveidots dublējums:"
+"<p><b>%1</b></p></qt>"
 
 #: src/command/loadfeedlistcommand.cpp:66
 #, kde-format
@@ -1903,8 +1904,8 @@ msgid ""
 "<qt>The standard feed list is corrupted (invalid OPML). Could not create a "
 "backup.</qt>"
 msgstr ""
-"<qt>Standarta plūsmu saraksts ir bojāts (kļūdains OPML). Nevar izveidot "
-"dublējumkopiju.</qt>"
+"<qt>Standarta plūsmu saraksts ir bojāts (nederīgs OPML). Nevar izveidot "
+"dublējumu.</qt>"
 
 #: src/command/loadfeedlistcommand.cpp:128
 #, kde-format
@@ -1926,7 +1927,7 @@ msgstr "XML parsēšanas kļūda"
 #, kde-kuit-format
 msgid "<qt><p>XML parsing error in line %1, column %2 of %3:</p><p>%4</p></qt>"
 msgstr ""
-"<qt><p>XML parsēšanas kļūda %1 rindiņā, %2 kolonnā no %3:</p><p>%4</p></qt>"
+"<qt><p>XML parsēšanas kļūda %3 %1. rindā, %2. kolonnā:</p><p>%4</p></qt>"
 
 #: src/command/loadfeedlistcommand.cpp:163
 #, kde-format
@@ -1934,8 +1935,8 @@ msgid ""
 "<qt>The standard feed list is corrupted (invalid XML). A backup was created:"
 "<p><b>%1</b></p></qt>"
 msgstr ""
-"<qt>Standarta ziņu avotu saraksts ir bojāts (kļūdains XML). Izveidota "
-"dublējumkopija:<p><b>%1</b></p></qt>"
+"<qt>Standarta plūsmu saraksts ir bojāts (nederīgs XML). Izveidots dublējums:"
+"<p><b>%1</b></p></qt>"
 
 #: src/command/loadfeedlistcommand.cpp:167
 #, kde-format
@@ -1943,8 +1944,8 @@ msgid ""
 "<qt>The standard feed list is corrupted (invalid XML). Could not create a "
 "backup.</qt>"
 msgstr ""
-"<qt>Standarta ziņu avotu saraksts ir bojāts (kļūdains XML). Nevar izveidot "
-"dublējumkopiju.</qt>"
+"<qt>Standarta plūsmu saraksts ir bojāts (nederīgs XML). Nevar izveidot "
+"dublējumu.</qt>"
 
 #: src/crashwidget/crashwidget.cpp:25
 #, kde-format
@@ -1993,7 +1994,7 @@ msgstr "&Iet"
 #: src/data/akregator_part.rc:52 src/data/akregator_shell.rc:29
 #, kde-format
 msgid "Fee&d"
-msgstr "&Ziņu avoti"
+msgstr "Plūs&ma"
 
 #. i18n: ectx: Menu (article)
 #: src/data/akregator_part.rc:65 src/data/akregator_shell.rc:34
@@ -2028,7 +2029,7 @@ msgstr "&Datne"
 #: src/feed/feedlist.cpp:162
 #, kde-format
 msgid "All Feeds"
-msgstr "Visi ziņu avoti"
+msgstr "Visas plūsmas"
 
 #: src/feed/feedpropertiesdialog.cpp:40
 #, kde-format
@@ -2075,17 +2076,17 @@ msgstr "Nekad"
 #, kde-format
 msgid "%v day"
 msgid_plural "%v days"
-msgstr[0] "v% diena"
-msgstr[1] "v% dienas"
-msgstr[2] "v% dienu"
+msgstr[0] "%v diena"
+msgstr[1] "%v dienas"
+msgstr[2] "%v dienu"
 
 #: src/feed/feedpropertiesdialog.cpp:125
 #, kde-format
 msgid "%v article"
 msgid_plural "%v articles"
-msgstr[0] "v% raksts"
-msgstr[1] "v% raksti"
-msgstr[2] "v% rakstu"
+msgstr[0] "%v raksts"
+msgstr[1] "%v raksti"
+msgstr[2] "%v rakstu"
 
 #: src/feed/feedpropertiesdialog.cpp:159
 #, kde-format
@@ -2161,7 +2162,7 @@ msgstr "Nenosaukts"
 #: src/frame/frame.cpp:142
 #, kde-format
 msgid "Loading…"
-msgstr "Ielāde…"
+msgstr "Ielādē…"
 
 #: src/frame/frame.cpp:156
 #, kde-format
@@ -2181,7 +2182,7 @@ msgstr "Varat aplūkot vairākus rakstus vairākās cilnēs."
 #: src/mainwidget.cpp:195
 #, kde-format
 msgid "Articles list."
-msgstr "Sarakts ar rakstiem."
+msgstr "Rakstu saraksts."
 
 #: src/mainwidget.cpp:256 src/mainwidget.cpp:683
 #, kde-format
@@ -2198,7 +2199,7 @@ msgstr "Par"
 msgid ""
 "<qt>Are you sure you want to mark <b>all articles in the feed</b> as read?</"
 "qt>"
-msgstr "<qt>Vai tiešām atzīmēt <b>visus rakstus plūsmā </b> kā lasītus?</qt>"
+msgstr "<qt>Vai tiešām atzīmēt <b>visus rakstus plūsmā</b> kā lasītus?</qt>"
 
 #: src/mainwidget.cpp:824
 #, kde-format
@@ -2227,7 +2228,7 @@ msgstr "Atzīmēt plūsmas kā lasītas"
 #: src/mainwidget.cpp:896 src/mainwidget.cpp:905 src/mainwidget.cpp:1306
 #, kde-format
 msgid "Networking is not available."
-msgstr "Tīkli nav pieejami."
+msgstr "Tīkls nav pieejams."
 
 #: src/mainwidget.cpp:913
 #, kde-format
@@ -2359,12 +2360,12 @@ msgstr "Servera URL:"
 #: src/plugins/miniflux/minifluxaccountwidget.cpp:36
 #, kde-format
 msgid "API Token:"
-msgstr "API žetons:"
+msgstr "API marķieris:"
 
 #: src/plugins/miniflux/minifluxaccountwidget.cpp:101
 #, kde-format
 msgid "Please enter a valid server URL and API token."
-msgstr "Norādiet derīgu servera URL un API žetonu."
+msgstr "Norādiet derīgu servera URL un API marķieri."
 
 #: src/plugins/miniflux/minifluxaccountwidget.cpp:101
 #, kde-format
@@ -2375,7 +2376,7 @@ msgstr "Nederīga ievade"
 #: src/plugins/miniflux/minifluxaccountwidget.cpp:110
 #, kde-format
 msgid "Successfully connected to the Miniflux server."
-msgstr "Veiksmīgi sazinājās ar „Miniflux“ serveri."
+msgstr "Veiksmīgi savienojās ar „Miniflux“ serveri."
 
 #: src/plugins/miniflux/minifluxaccountwidget.cpp:110
 #, kde-format
@@ -2397,7 +2398,7 @@ msgstr "Savienojums neizdevās"
 #: src/plugins/miniflux/minifluxclient.cpp:72
 #, kde-format
 msgid "HTTP error %1"
-msgstr ""
+msgstr "HTTP kļūda %1"
 
 #: src/plugins/miniflux/minifluxplugin.cpp:74
 #, kde-format
@@ -2427,12 +2428,12 @@ msgstr "Ielādēšana ir atcelta"
 #: src/subscription/subscriptionlistjobs.cpp:54
 #, kde-format
 msgid "Feed list was deleted"
-msgstr "Plūsma ir izdzēsta"
+msgstr "Plūsmu saraksts ir izdzēsts"
 
 #: src/subscription/subscriptionlistjobs.cpp:64
 #, kde-format
 msgid "Node or destination folder not found"
-msgstr "Mezgls vai mērķa mape nav atrasta"
+msgstr "Mezgls vai galamērķa mape nav atrasta"
 
 #: src/subscription/subscriptionlistjobs.cpp:71
 #, kde-format
@@ -2442,7 +2443,7 @@ msgstr "Nevar pārvietot mapi „%1“ uz tās apakšmapi „%2“"
 #: src/subscription/subscriptionlistmodel.cpp:54
 #, kde-format
 msgid "Timeout on remote server"
-msgstr "Noilgums servera pusē"
+msgstr "Attālā servera noildze"
 
 #: src/subscription/subscriptionlistmodel.cpp:56
 #, kde-format
@@ -2452,22 +2453,22 @@ msgstr "Nezināms resursdators"
 #: src/subscription/subscriptionlistmodel.cpp:58
 #, kde-format
 msgid "Feed file not found on remote server"
-msgstr "Ziņu avota datne serverī nav atrasts"
+msgstr "Plūsmas datne attālajā serverī nav atrasta"
 
 #: src/subscription/subscriptionlistmodel.cpp:60
 #, kde-format
 msgid "Could not read feed (invalid XML)"
-msgstr "Nevar nolasīt ziņu avotu (XML kļūda)"
+msgstr "Nevar nolasīt plūsmu (nederīgs XML)"
 
 #: src/subscription/subscriptionlistmodel.cpp:62
 #, kde-format
 msgid "Could not read feed (unknown format)"
-msgstr "Nevar nolasīt ziņu avotu (nezināms formāts)"
+msgstr "Nevar nolasīt plūsmu (nezināms formāts)"
 
 #: src/subscription/subscriptionlistmodel.cpp:64
 #, kde-format
 msgid "Could not read feed (invalid feed)"
-msgstr "Nevar nolasīt ziņu avotu (nederīgs ziņu avots)"
+msgstr "Nevar nolasīt plūsmu (nederīga plūsma)"
 
 #: src/subscription/subscriptionlistmodel.cpp:255
 #, kde-format
@@ -2568,7 +2569,7 @@ msgstr "Pievienot jaunu plūsmu"
 #: src/ui/addfeedwidgetbase.ui:135
 #, kde-format
 msgid "Feed &URL:"
-msgstr "Plūsmas &URL"
+msgstr "Plūsmas &URL:"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, Akregator::FeedPropertiesWidgetBase)
 #: src/ui/feedpropertieswidgetbase.ui:20
@@ -2580,19 +2581,19 @@ msgstr "Plūsmas īpašības"
 #: src/ui/feedpropertieswidgetbase.ui:45
 #, kde-format
 msgid "&General"
-msgstr "&Pamata"
+msgstr "&Vispārīgi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cb_updateInterval)
 #: src/ui/feedpropertieswidgetbase.ui:57
 #, kde-format
 msgid "U&se a custom update interval"
-msgstr "&Pielāgots plūsmas atjaunošanas intervāls"
+msgstr "Izmantot &pielāgotu atjaunināšanas intervālu"
 
 #. i18n: ectx: property (text), widget (QLabel, updateLabel)
 #: src/ui/feedpropertieswidgetbase.ui:91
 #, kde-format
 msgid "Update ever&y:"
-msgstr "Atjaunot i&k pēc:"
+msgstr "Atjaunināt i&k pēc:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_useNotification)
 #: src/ui/feedpropertieswidgetbase.ui:120
@@ -2604,13 +2605,13 @@ msgstr "&Paziņot par jauniem rakstiem"
 #: src/ui/feedpropertieswidgetbase.ui:135
 #, kde-format
 msgid "&URL:"
-msgstr "&URL"
+msgstr "&URL:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: src/ui/feedpropertieswidgetbase.ui:145
 #, kde-format
 msgid "&Name:"
-msgstr "&Nosaukums"
+msgstr "&Nosaukums:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, feedNameEdit)
 #: src/ui/feedpropertieswidgetbase.ui:164
@@ -2658,7 +2659,7 @@ msgstr "&Dzēst rakstus, kas ir vecāki par:"
 #: src/ui/feedpropertieswidgetbase.ui:343
 #, kde-format
 msgid "Adva&nced"
-msgstr "&Papildus"
+msgstr "Papild&u"
 
 #. i18n: ectx: property (text), widget (QCheckBox, checkBox_loadWebsite)
 #: src/ui/feedpropertieswidgetbase.ui:376
@@ -2700,7 +2701,7 @@ msgstr "Atzīmēt rakstu kā nelasītu"
 #: src/urlhandler/webengine/urlhandlerwebengine.cpp:105
 #, kde-format
 msgid "Change Important Flag"
-msgstr "Mainīt svarīguma karodziņu"
+msgstr "Mainīt svarīguma karogu"
 
 #: src/urlhandler/webengine/urlhandlerwebengine.cpp:107
 #, kde-format
