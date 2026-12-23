@@ -246,7 +246,7 @@
           <li xml:lang="ka">Miniflux ახლა მხარდაჭერილია. იხილეთ ახალი ვარიანტი "ინტერნეტანგარიშის დამატება" ფაილის მენიუში Miniflux ანგარიშის ოსტატის გასახსნელად.</li>
           <li xml:lang="ko">이제 Miniflux를 지원합니다. 파일 메뉴의 "온라인 계정 추가" 옵션을 통해서 Miniflux 계정 마법사를 열면 됩니다.</li>
           <li xml:lang="lt">Dabar yra palaikoma Miniflux. Žiūrėkite Failo meniu naują parinktį „Pridėti internetinę paskyrą“ norėdami atverti Miniflux paskyros vediklį.</li>
-          <li xml:lang="lv">Atbalstīts arī „Miniflux“. Lai atvērtu „Miniflux“ konta vedni, meklējiet jauno „Pievienot tiešsaistes kontu“ opciju Datnes izvēlnē</li>
+          <li xml:lang="lv">Tagad atbalstīts arī „Miniflux“. Lai atvērtu „Miniflux“ konta vedni, izvēlnē „Datne“ izvēlieties jauno opciju „Pievienot tiešsaistes kontu“.</li>
           <li xml:lang="nl">Miniflux wordt nu ondersteund. Gebruik de nieuwe optie "Online account toevoegen" in het menu Bestand om de assistent voor Miniflux-accounts te openen.</li>
           <li xml:lang="pt-BR">O Miniflux agora é suportado. Veja a nova opção "Adicionar conta online" no menu Arquivo para abrir o assistente de conta do Miniflux.</li>
           <li xml:lang="ru">Добавлена поддержка Miniflux. Чтобы открыть мастер настройки учётной записи Miniflux, выберите в меню «Файл» новый пункт «Добавить сетевую учётную запись…».</li>
@@ -381,7 +381,7 @@
           <li xml:lang="ka">დაემატა ახალი სიახლეების ვიჯეტი.</li>
           <li xml:lang="ko">새 새로운 항목 위젯을 추가했습니다.</li>
           <li xml:lang="lt">Pridėtas naujas „Kas naujo“ valdiklis.</li>
-          <li xml:lang="lv">Pievienota „Kas jauns“ logdaļa</li>
+          <li xml:lang="lv">Pievienots jauns „Kas jauns“ logrīks.</li>
           <li xml:lang="nl">Nieuw widget Wat-is-nieuw toevoegen.</li>
           <li xml:lang="pl">Dodano nowy element interfejsu "co nowego".</li>
           <li xml:lang="pt-BR">Adicionado novo elemento 'O que há de novo?'.</li>
@@ -427,6 +427,7 @@
         <p xml:lang="ka">გადატანილია Qt6-ზე.</p>
         <p xml:lang="ko">Qt6으로 이식되었습니다.</p>
         <p xml:lang="lt">Qt6 realizavimas.</p>
+        <p xml:lang="lv">Pārnests uz Qt6.</p>
         <p xml:lang="nl">Overgezet naar Qt6.</p>
         <p xml:lang="pt-BR">Porte para o Qt6.</p>
         <p xml:lang="ru">Перенос на Qt6.</p>
