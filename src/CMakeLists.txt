@@ -43,6 +43,16 @@ file(GLOB ICONS_AKREGATOR_SRCS "${CMAKE_CURRENT_SOURCE_DIR}/icons/*-apps-akregat
 ecm_add_app_icon(akregator_SRCS ICONS ${ICONS_AKREGATOR_SRCS})
 
 add_executable(akregator ${akregator_SRCS})
+if(APPLE)
+    set_target_properties(
+        akregator
+        PROPERTIES
+            MACOSX_BUNDLE_BUNDLE_NAME
+                "Akregator"
+            MACOSX_BUNDLE_GUI_IDENTIFIER
+                "org.kde.akregator"
+    )
+endif()
 
 target_link_libraries(
     akregator
