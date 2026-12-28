@@ -4,8 +4,10 @@ include_directories(
     ${CMAKE_CURRENT_SOURCE_DIR}
     ${CMAKE_CURRENT_BINARY_DIR}
 )
-
+include(ECMMarkNonGuiExecutable)
 add_executable(akregatorstorageexporter)
+ecm_mark_nongui_executable(akregatorstorageexporter)
+
 target_sources(akregatorstorageexporter PRIVATE akregatorstorageexporter.cpp)
 target_link_libraries(
     akregatorstorageexporter
