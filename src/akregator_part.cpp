@@ -375,7 +375,7 @@ void Part::feedListLoaded(const QSharedPointer<FeedList> &list)
     }
 
     if (Settings::fetchOnStartup()) {
-        m_mainWidget->slotFetchAllFeeds();
+        m_mainWidget->fetchOnStartup();
     }
 }
 

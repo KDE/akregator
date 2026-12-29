@@ -873,15 +873,13 @@ void MainWidget::slotDoIntervalFetches()
     if (!m_feedList) {
         return;
     }
-#if 0
-    // the following solid check apparently doesn't work reliably and causes
-    // interval fetching not working although the user is actually online (but solid reports he's not
-    const Networking::Status status = Solid::Networking::status();
-    if (status != Networking::Connected && status != Networking::Unknown) {
-        return;
+    // A failed fetch also updates the last fetch time. Do not try while offline,
+    // otherwise the feeds are not due anymore when the network is back.
+    if (isNetworkAvailable()) {
+        m_feedList->addToFetchQueue(Kernel::self()->fetchQueue(), true);
+    } else {
+        m_mainFrame->slotSetStatusText(i18n("Networking is not available."));
     }
-#endif
-    m_feedList->addToFetchQueue(Kernel::self()->fetchQueue(), true);
 }
 
 void MainWidget::slotFetchCurrentFeed()
@@ -904,6 +902,17 @@ void MainWidget::slotFetchAllFeeds()
     } else if (m_feedList) {
         m_mainFrame->slotSetStatusText(i18n("Networking is not available."));
     }
+}
+
+void MainWidget::fetchOnStartup()
+{
+    if (!isNetworkAvailable()) {
+        // If the network is not available yet, slotNetworkStatusChanged() tries again.
+        m_startupFetchPending = true;
+        return;
+    }
+    slotFetchAllFeeds();
+    m_startupFetchPending = false;
 }
 
 void MainWidget::slotFetchingStarted()
@@ -1301,7 +1310,11 @@ void MainWidget::slotNetworkStatusChanged(bool status)
 {
     if (status) {
         m_mainFrame->slotSetStatusText(i18n("Networking is available now."));
-        this->slotFetchAllFeeds();
+        if (m_startupFetchPending) {
+            fetchOnStartup();
+        } else {
+            slotDoIntervalFetches();
+        }
     } else {
         m_mainFrame->slotSetStatusText(i18n("Networking is not available."));
     }
