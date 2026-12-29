@@ -98,6 +98,9 @@ public:
     // Returns true if networking is available
     [[nodiscard]] bool isNetworkAvailable() const;
 
+    /** fetches all feeds, or waits until the network is available and fetches them then */
+    void fetchOnStartup();
+
     enum ViewMode {
         NormalView = 0,
         WidescreenView,
@@ -275,6 +278,7 @@ private:
 
     bool m_shuttingDown = false;
     bool m_displayingAboutPage = false;
+    bool m_startupFetchPending = false;
 
     ActionManagerImpl *m_actionManager = nullptr;
     FeedListManagementImpl *const m_feedListManagementInterface = nullptr;
