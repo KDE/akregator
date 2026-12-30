@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: kdepim-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-04 03:10+0000\n"
-"PO-Revision-Date: 2026-11-19 19:33+0300\n"
+"PO-Revision-Date: 2026-12-29 22:41+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -29,7 +29,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 "(http: //www.transifex.com/projects/p/kdepim-k-tr/language/tr/)\n"
 
 #, kde-format
@@ -52,7 +52,7 @@ msgid ""
 "collects the content for you."
 msgstr ""
 "Özet akışı okuyucuları, haber, bloglar ve çevrim içi sitelerdeki diğer "
-"içerikler de dahil olmak üzere farklı içerik türlerine göz atmak için uygun "
+"içerikler de dâhil olmak üzere farklı içerik türlerine göz atmak için uygun "
 "bir yol sağlar. En sevdiğiniz web sitelerini güncellemeler için elle "
 "denetlemek yerine, Akregator sizin için içeriği toplar."
 
@@ -471,7 +471,7 @@ msgstr "Görev çubuğunda okunmamış yazıları göster"
 #: configuration/ui/settings_general.ui:50 interfaces/akregator.kcfg:9
 #, kde-format
 msgid "Hide feeds with no unread articles"
-msgstr "Okunmamış yazı olan beslemeleri gizle"
+msgstr "Okunmamış yazısı olmayan beslemeleri gizle"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_LockFeedsInPlace)
 #: configuration/ui/settings_general.ui:57
@@ -496,7 +496,7 @@ msgstr "Yeni yazılar geldiğinde haber almak için burayı seçin."
 #: configuration/ui/settings_general.ui:77
 #, kde-format
 msgid "Use &notifications for all feeds"
-msgstr "Tüm haberler için bildirimleri kulla&n"
+msgstr "Tüm beslemeler için bildirimleri kulla&n"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_DisableSaveAsNotification)
 #: configuration/ui/settings_general.ui:84
@@ -514,7 +514,7 @@ msgstr "&Aralıklarla almayı etkinleştir"
 #: configuration/ui/settings_general.ui:119
 #, kde-format
 msgid "Fetch feeds every:"
-msgstr "Yazı beslemerini alma sıklığı:"
+msgstr "Yazı beslemelerini alma sıklığı:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_PlasmaActivitySupport)
 #: configuration/ui/settings_general.ui:157
@@ -1329,7 +1329,7 @@ msgstr "Si&l"
 #: src/actions/actionmanagerimpl.cpp:388
 #, kde-format
 msgid "&Mark As"
-msgstr "&Farklı İmle"
+msgstr "&Şöyle İmle"
 
 #: src/actions/actionmanagerimpl.cpp:392
 #, kde-format
