@@ -167,7 +167,7 @@ find_package(KPim6WebEngineViewer ${MESSAGELIB_LIB_VERSION} CONFIG REQUIRED)
 find_package(KPim6PimCommon ${PIMCOMMON_LIB_VERSION} CONFIG REQUIRED)
 find_package(KPim6PimCommonActivities ${PIMCOMMON_LIB_VERSION} CONFIG)
 
-set(QT6KEYCHAIN_LIB_VERSION "0.15.0")
+set(QT6KEYCHAIN_LIB_VERSION "0.16.0")
 find_package(Qt6Keychain ${QT6KEYCHAIN_LIB_VERSION} CONFIG REQUIRED)
 set_package_properties(
     Qt6Keychain
