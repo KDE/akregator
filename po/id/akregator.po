@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akregator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:04+0000\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
 "PO-Revision-Date: 2023-01-02 07:22+0700\n"
 "Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
 "Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
@@ -968,7 +968,7 @@ msgstr ""
 #: kontactplugin/akregator_plugin.cpp:28 src/aboutdata.cpp:21
 #: src/akregator_part.cpp:130
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:144
-#: src/mainwidget.cpp:136 src/mainwidget.cpp:1333 src/trayicon.cpp:40
+#: src/mainwidget.cpp:136 src/mainwidget.cpp:1346 src/trayicon.cpp:40
 #: src/trayicon.cpp:53
 #, kde-format
 msgid "Akregator"
@@ -2225,23 +2225,24 @@ msgctxt "@title:window"
 msgid "Mark Feeds as Read"
 msgstr "Tandai Feed sebagai Dibaca"
 
-#: src/mainwidget.cpp:896 src/mainwidget.cpp:905 src/mainwidget.cpp:1306
+#: src/mainwidget.cpp:881 src/mainwidget.cpp:894 src/mainwidget.cpp:903
+#: src/mainwidget.cpp:1319
 #, kde-format
 msgid "Networking is not available."
 msgstr "Jaringan tidak tersedia."
 
-#: src/mainwidget.cpp:913
+#: src/mainwidget.cpp:922
 #, fuzzy, kde-format
 #| msgid "Fetching Feeds..."
 msgid "Fetching Feeds…"
 msgstr "Mengambil Feed..."
 
-#: src/mainwidget.cpp:1111
+#: src/mainwidget.cpp:1120
 #, kde-format
 msgid "<qt>Are you sure you want to delete article <b>%1</b>?</qt>"
 msgstr "<qt>Apakah Anda yakin ingin menghapus artikel <b>%1</b>?</qt>"
 
-#: src/mainwidget.cpp:1114
+#: src/mainwidget.cpp:1123
 #, kde-format
 msgid "<qt>Are you sure you want to delete the selected article?</qt>"
 msgid_plural ""
@@ -2249,14 +2250,14 @@ msgid_plural ""
 msgstr[0] "<qt>Apakah Anda yakin ingin menghapus artikel yang dipilih?</qt>"
 msgstr[1] "<qt>Apakah Anda yakin ingin menghapus %1 artikel yang dipilih?</qt>"
 
-#: src/mainwidget.cpp:1121
+#: src/mainwidget.cpp:1130
 #, fuzzy, kde-format
 #| msgid "Delete Article"
 msgctxt "@title:window"
 msgid "Delete Article"
 msgstr "Hapus Artikel"
 
-#: src/mainwidget.cpp:1303
+#: src/mainwidget.cpp:1312
 #, kde-format
 msgid "Networking is available now."
 msgstr "Jaringan sekarang tersedia."

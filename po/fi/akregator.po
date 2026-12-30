@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akregator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:04+0000\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
 "PO-Revision-Date: 2026-11-06 12:40+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -993,7 +993,7 @@ msgstr "Tyhjää pikasuodatin syötettä vaihdettaessa."
 #: kontactplugin/akregator_plugin.cpp:28 src/aboutdata.cpp:21
 #: src/akregator_part.cpp:130
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:144
-#: src/mainwidget.cpp:136 src/mainwidget.cpp:1333 src/trayicon.cpp:40
+#: src/mainwidget.cpp:136 src/mainwidget.cpp:1346 src/trayicon.cpp:40
 #: src/trayicon.cpp:53
 #, kde-format
 msgid "Akregator"
@@ -2229,22 +2229,23 @@ msgctxt "@title:window"
 msgid "Mark Feeds as Read"
 msgstr "Merkitse syötteet luetuiksi"
 
-#: src/mainwidget.cpp:896 src/mainwidget.cpp:905 src/mainwidget.cpp:1306
+#: src/mainwidget.cpp:881 src/mainwidget.cpp:894 src/mainwidget.cpp:903
+#: src/mainwidget.cpp:1319
 #, kde-format
 msgid "Networking is not available."
 msgstr "Verkkoyhteys ei ole saatavilla."
 
-#: src/mainwidget.cpp:913
+#: src/mainwidget.cpp:922
 #, kde-format
 msgid "Fetching Feeds…"
 msgstr "Noudetaan syötteitä…"
 
-#: src/mainwidget.cpp:1111
+#: src/mainwidget.cpp:1120
 #, kde-format
 msgid "<qt>Are you sure you want to delete article <b>%1</b>?</qt>"
 msgstr "<qt>Haluatko varmasti poistaa artikkelin <b>%1</b>?</qt>"
 
-#: src/mainwidget.cpp:1114
+#: src/mainwidget.cpp:1123
 #, kde-format
 msgid "<qt>Are you sure you want to delete the selected article?</qt>"
 msgid_plural ""
@@ -2252,13 +2253,13 @@ msgid_plural ""
 msgstr[0] "<qt>Haluatko varmasti poistaa valitun artikkelin?</qt>"
 msgstr[1] "<qt>Haluatko varmasti poistaa valitut %1 artikkelia?</qt>"
 
-#: src/mainwidget.cpp:1121
+#: src/mainwidget.cpp:1130
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Article"
 msgstr "Poista artikkeli"
 
-#: src/mainwidget.cpp:1303
+#: src/mainwidget.cpp:1312
 #, kde-format
 msgid "Networking is available now."
 msgstr "Verkkoyhteys on nyt saatavilla."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akregator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:04+0000\n"
+"POT-Creation-Date: 2026-12-30 01:12+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -47,7 +47,7 @@ msgid ""
 "want to see this page anymore, <a href='config:/disable_introduction'>click "
 "here</a>."
 msgstr ""
-"Akregator dan foydalaniş haqida köproq maʼlumot oliş uçun <a href='https://"
+"Akregatordan foydalaniş haqida köproq maʼlumot oliş uçun <a href='https://"
 "kontact.kde.org/components/akregator/'>Akregator veb-saytini</a> tekşiring. "
 "Agar uşbu sahifani boşqa körişni istamasangiz, <a href='config:/"
 "disable_introduction'>bu yerga bosing</a>."
@@ -417,7 +417,7 @@ msgstr "URL manzillarni Google Safe Browsing API orqali tekşiriş"
 #: configuration/ui/settings_browser.ui:153 interfaces/akregator.kcfg:203
 #, kde-format
 msgid "Enable JavaScript"
-msgstr "JavaScript ni yoqiş"
+msgstr "JavaScriptni yoqiş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: configuration/ui/settings_browser.ui:163
@@ -983,7 +983,7 @@ msgstr "Tasmalar almaşganda tezkor filtrni tiklaydi."
 #: kontactplugin/akregator_plugin.cpp:28 src/aboutdata.cpp:21
 #: src/akregator_part.cpp:130
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:144
-#: src/mainwidget.cpp:136 src/mainwidget.cpp:1333 src/trayicon.cpp:40
+#: src/mainwidget.cpp:136 src/mainwidget.cpp:1346 src/trayicon.cpp:40
 #: src/trayicon.cpp:53
 #, kde-format
 msgid "Akregator"
@@ -1162,7 +1162,7 @@ msgstr "Belgilar"
 #, kde-format
 msgctxt "@info:credit"
 msgid "George Staikos"
-msgstr "(C) 2004, Jorj Staykos (George Staikos)"
+msgstr "George Staikos"
 
 #: src/aboutdata.cpp:44
 #, kde-format
@@ -1239,7 +1239,7 @@ msgstr "Onlayn hisob qöşiş…"
 #: src/actions/actionmanagerimpl.cpp:213
 #, kde-format
 msgid "&Configure Akregator…"
-msgstr "Akregator ni &sozlaş…"
+msgstr "Akregatorni &sozlaş…"
 
 #: src/actions/actionmanagerimpl.cpp:232
 #, kde-format
@@ -2224,22 +2224,23 @@ msgctxt "@title:window"
 msgid "Mark Feeds as Read"
 msgstr "Tasmalarni öqilgan deb belgilaş"
 
-#: src/mainwidget.cpp:896 src/mainwidget.cpp:905 src/mainwidget.cpp:1306
+#: src/mainwidget.cpp:881 src/mainwidget.cpp:894 src/mainwidget.cpp:903
+#: src/mainwidget.cpp:1319
 #, kde-format
 msgid "Networking is not available."
 msgstr "Tarmoq mavjud emas."
 
-#: src/mainwidget.cpp:913
+#: src/mainwidget.cpp:922
 #, kde-format
 msgid "Fetching Feeds…"
 msgstr "Tasmalar olinmoqda…"
 
-#: src/mainwidget.cpp:1111
+#: src/mainwidget.cpp:1120
 #, kde-format
 msgid "<qt>Are you sure you want to delete article <b>%1</b>?</qt>"
 msgstr "<qt><b>%1</b> maqolasini öçirişga işonçingiz komilmi?</qt>"
 
-#: src/mainwidget.cpp:1114
+#: src/mainwidget.cpp:1123
 #, kde-format
 msgid "<qt>Are you sure you want to delete the selected article?</qt>"
 msgid_plural ""
@@ -2247,13 +2248,13 @@ msgid_plural ""
 msgstr[0] "<qt>Tanlangan maqolani öçirişga işonçingiz komilmi?</qt>"
 msgstr[1] "<qt>Tanlangan %1 ta maqolani öçirişga işonçingiz komilmi?</qt>"
 
-#: src/mainwidget.cpp:1121
+#: src/mainwidget.cpp:1130
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Article"
 msgstr "Maqolani öçiriş"
 
-#: src/mainwidget.cpp:1303
+#: src/mainwidget.cpp:1312
 #, kde-format
 msgid "Networking is available now."
 msgstr "Tarmoq endi mavjud."
@@ -2342,7 +2343,7 @@ msgstr "Ulanişni sinab köriş"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "My Miniflux"
-msgstr "Mening Miniflux im"
+msgstr "Mening Minifluxim"
 
 #: src/plugins/miniflux/minifluxaccountwidget.cpp:32
 #, kde-format
@@ -2390,7 +2391,7 @@ msgstr "Ulanib bölmadi: %1"
 #, kde-format
 msgctxt "@title:window"
 msgid "Connection Failed"
-msgstr "Uquvsiz ulaniş (Ulaniş muvaffaqiyatsiz tugadi)"
+msgstr "Ulaniş muvaffaqiyatsiz tugadi"
 
 #: src/plugins/miniflux/minifluxclient.cpp:72
 #, kde-format
@@ -2747,7 +2748,7 @@ msgstr "Öqilmagan"
 #, kde-format
 msgctxt "Read articles filter"
 msgid "Read"
-msgstr "Öqiş"
+msgstr "Öqilgan"
 
 #: src/widgets/statussearchbuttons.cpp:67
 #, kde-format
