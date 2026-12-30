@@ -39,7 +39,7 @@ public:
     {
         const QString msg = node->title().isEmpty()
             ? i18n("<qt>Are you sure you want to delete this folder and its feeds and subfolders?</qt>")
-            : i18n("<qt>Are you sure you want to delete folder <b>%1</b> and its feeds and subfolders?</qt>", node->title());
+            : i18n("<qt>Are you sure you want to delete folder <b>%1</b> and its feeds and subfolders?</qt>", node->title().toHtmlEscaped());
 
         if (KMessageBox::warningContinueCancel(m_widget,
                                                msg,
@@ -62,7 +62,7 @@ public:
         if (node->title().isEmpty()) {
             msg = i18n("<qt>Are you sure you want to delete this feed?</qt>");
         } else {
-            msg = i18n("<qt>Are you sure you want to delete feed <b>%1</b>?</qt>", node->title());
+            msg = i18n("<qt>Are you sure you want to delete feed <b>%1</b>?</qt>", node->title().toHtmlEscaped());
         }
 
         if (KMessageBox::warningContinueCancel(m_widget,

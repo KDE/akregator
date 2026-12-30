@@ -78,11 +78,11 @@ void NotificationManager::doNotify()
 
             // starting a new feed
             feedTitle = currentFeedTitle;
-            message += u"<p><b>%1:</b></p>"_s.arg(feedTitle);
+            message += u"<p><b>%1:</b></p>"_s.arg(feedTitle.toHtmlEscaped());
         }
         // check not exceeding maxNewArticlesShown per feed
         if (entriesCount <= maxNewArticlesShown) {
-            message += i.title() + "<br>"_L1;
+            message += i.title().toHtmlEscaped() + "<br>"_L1;
         }
         entriesCount++;
     }
