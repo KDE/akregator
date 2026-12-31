@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 03:10+0000\n"
+"POT-Creation-Date: 2026-12-31 03:11+0000\n"
 "PO-Revision-Date: 2024-04-23 19:24\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -958,7 +958,7 @@ msgstr "更改订阅时重置快速过滤器。"
 #: kontactplugin/akregator_plugin.cpp:28 src/aboutdata.cpp:21
 #: src/akregator_part.cpp:126
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:144
-#: src/mainwidget.cpp:134 src/mainwidget.cpp:1331 src/trayicon.cpp:40
+#: src/mainwidget.cpp:134 src/mainwidget.cpp:1344 src/trayicon.cpp:40
 #: src/trayicon.cpp:53
 #, kde-format
 msgid "Akregator"
@@ -2161,35 +2161,36 @@ msgctxt "@title:window"
 msgid "Mark Feeds as Read"
 msgstr "将订阅标为已读"
 
-#: src/mainwidget.cpp:894 src/mainwidget.cpp:903 src/mainwidget.cpp:1304
+#: src/mainwidget.cpp:880 src/mainwidget.cpp:892 src/mainwidget.cpp:901
+#: src/mainwidget.cpp:1317
 #, kde-format
 msgid "Networking is not available."
 msgstr "网络不可用。"
 
-#: src/mainwidget.cpp:911
+#: src/mainwidget.cpp:920
 #, kde-format
 msgid "Fetching Feeds…"
 msgstr "正在抓取订阅..."
 
-#: src/mainwidget.cpp:1109
+#: src/mainwidget.cpp:1118
 #, kde-format
 msgid "<qt>Are you sure you want to delete article <b>%1</b>?</qt>"
 msgstr "<qt>您确定要删除文章 <b>%1</b> 吗？</qt>"
 
-#: src/mainwidget.cpp:1112
+#: src/mainwidget.cpp:1121
 #, kde-format
 msgid "<qt>Are you sure you want to delete the selected article?</qt>"
 msgid_plural ""
 "<qt>Are you sure you want to delete the %1 selected articles?</qt>"
 msgstr[0] "<qt>您确定要删除这 %1 篇文章吗？</qt>"
 
-#: src/mainwidget.cpp:1119
+#: src/mainwidget.cpp:1128
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Article"
 msgstr "删除文章"
 
-#: src/mainwidget.cpp:1301
+#: src/mainwidget.cpp:1310
 #, kde-format
 msgid "Networking is available now."
 msgstr "网络现在可用。"

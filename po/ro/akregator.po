@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akregator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 03:10+0000\n"
+"POT-Creation-Date: 2026-12-31 03:11+0000\n"
 "PO-Revision-Date: 2025-10-20 10:47+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -994,7 +994,7 @@ msgstr "Curăță filtrul rapid la schimbarea fluxului."
 #: kontactplugin/akregator_plugin.cpp:28 src/aboutdata.cpp:21
 #: src/akregator_part.cpp:126
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:144
-#: src/mainwidget.cpp:134 src/mainwidget.cpp:1331 src/trayicon.cpp:40
+#: src/mainwidget.cpp:134 src/mainwidget.cpp:1344 src/trayicon.cpp:40
 #: src/trayicon.cpp:53
 #, kde-format
 msgid "Akregator"
@@ -2265,22 +2265,23 @@ msgctxt "@title:window"
 msgid "Mark Feeds as Read"
 msgstr "Marchează fluxurile ca citite"
 
-#: src/mainwidget.cpp:894 src/mainwidget.cpp:903 src/mainwidget.cpp:1304
+#: src/mainwidget.cpp:880 src/mainwidget.cpp:892 src/mainwidget.cpp:901
+#: src/mainwidget.cpp:1317
 #, kde-format
 msgid "Networking is not available."
 msgstr "Rețeaua nu e disponibilă."
 
-#: src/mainwidget.cpp:911
+#: src/mainwidget.cpp:920
 #, kde-format
 msgid "Fetching Feeds…"
 msgstr "Se preiau fluxuri…"
 
-#: src/mainwidget.cpp:1109
+#: src/mainwidget.cpp:1118
 #, kde-format
 msgid "<qt>Are you sure you want to delete article <b>%1</b>?</qt>"
 msgstr "<qt>Sigur ștergeți articolul <b>%1</b>?</qt>"
 
-#: src/mainwidget.cpp:1112
+#: src/mainwidget.cpp:1121
 #, kde-format
 msgid "<qt>Are you sure you want to delete the selected article?</qt>"
 msgid_plural ""
@@ -2289,13 +2290,13 @@ msgstr[0] "<qt>Sigur ștergeți articolul ales?</qt>"
 msgstr[1] "<qt>Sigur ștergeți cele %1 articole alese?</qt>"
 msgstr[2] "<qt>Sigur ștergeți cele %1 de articole alese?</qt>"
 
-#: src/mainwidget.cpp:1119
+#: src/mainwidget.cpp:1128
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Article"
 msgstr "Șterge articolul"
 
-#: src/mainwidget.cpp:1301
+#: src/mainwidget.cpp:1310
 #, kde-format
 msgid "Networking is available now."
 msgstr "Rețeaua e disponibilă acum."

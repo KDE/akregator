@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akregator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 03:10+0000\n"
+"POT-Creation-Date: 2026-12-31 03:11+0000\n"
 "PO-Revision-Date: 2026-11-14 16:15+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -1007,7 +1007,7 @@ msgstr "Resetuje brzi filter pri mijenjanju dovoda."
 #: kontactplugin/akregator_plugin.cpp:28 src/aboutdata.cpp:21
 #: src/akregator_part.cpp:126
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:144
-#: src/mainwidget.cpp:134 src/mainwidget.cpp:1331 src/trayicon.cpp:40
+#: src/mainwidget.cpp:134 src/mainwidget.cpp:1344 src/trayicon.cpp:40
 #: src/trayicon.cpp:53
 #, kde-format
 msgid "Akregator"
@@ -2274,22 +2274,23 @@ msgid "Mark Feeds as Read"
 msgstr "Označavanje dovoda kao pročitanih"
 
 # rewrite-msgid: /Networking/Network/
-#: src/mainwidget.cpp:894 src/mainwidget.cpp:903 src/mainwidget.cpp:1304
+#: src/mainwidget.cpp:880 src/mainwidget.cpp:892 src/mainwidget.cpp:901
+#: src/mainwidget.cpp:1317
 #, kde-format
 msgid "Networking is not available."
 msgstr "Mreža nije dostupna."
 
-#: src/mainwidget.cpp:911
+#: src/mainwidget.cpp:920
 #, kde-format
 msgid "Fetching Feeds…"
 msgstr "Očitavam dovode…"
 
-#: src/mainwidget.cpp:1109
+#: src/mainwidget.cpp:1118
 #, kde-format
 msgid "<qt>Are you sure you want to delete article <b>%1</b>?</qt>"
 msgstr "<qt>Želite li zaista da obrišete članak <b>%1</b>?</qt>"
 
-#: src/mainwidget.cpp:1112
+#: src/mainwidget.cpp:1121
 #, kde-format
 msgid "<qt>Are you sure you want to delete the selected article?</qt>"
 msgid_plural ""
@@ -2299,14 +2300,14 @@ msgstr[1] "<qt>Želite li zaista da obrišete %1 odabrana članka?</qt>"
 msgstr[2] "<qt>Želite li zaista da obrišete %1 odabranih članaka?</qt>"
 msgstr[3] "<qt>Želite li zaista da obrišete odabrani članak?</qt>"
 
-#: src/mainwidget.cpp:1119
+#: src/mainwidget.cpp:1128
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Article"
 msgstr "Brisanje članka"
 
 # rewrite-msgid: /Networking/Network/
-#: src/mainwidget.cpp:1301
+#: src/mainwidget.cpp:1310
 #, kde-format
 msgid "Networking is available now."
 msgstr "Mreža je sada dostupna."

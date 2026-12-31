@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akregator\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 03:10+0000\n"
+"POT-Creation-Date: 2026-12-31 03:11+0000\n"
 "PO-Revision-Date: 2023-11-07 21:26+0100\n"
 "Last-Translator: Enol P. <enolp@softastur.org>\n"
 "Language-Team: \n"
@@ -951,7 +951,7 @@ msgstr ""
 #: kontactplugin/akregator_plugin.cpp:28 src/aboutdata.cpp:21
 #: src/akregator_part.cpp:126
 #: src/articleviewer-ng/webengine/articleviewerwebengine.cpp:144
-#: src/mainwidget.cpp:134 src/mainwidget.cpp:1331 src/trayicon.cpp:40
+#: src/mainwidget.cpp:134 src/mainwidget.cpp:1344 src/trayicon.cpp:40
 #: src/trayicon.cpp:53
 #, kde-format
 msgid "Akregator"
@@ -2160,22 +2160,23 @@ msgctxt "@title:window"
 msgid "Mark Feeds as Read"
 msgstr ""
 
-#: src/mainwidget.cpp:894 src/mainwidget.cpp:903 src/mainwidget.cpp:1304
+#: src/mainwidget.cpp:880 src/mainwidget.cpp:892 src/mainwidget.cpp:901
+#: src/mainwidget.cpp:1317
 #, kde-format
 msgid "Networking is not available."
 msgstr ""
 
-#: src/mainwidget.cpp:911
+#: src/mainwidget.cpp:920
 #, kde-format
 msgid "Fetching Feeds…"
 msgstr ""
 
-#: src/mainwidget.cpp:1109
+#: src/mainwidget.cpp:1118
 #, kde-format
 msgid "<qt>Are you sure you want to delete article <b>%1</b>?</qt>"
 msgstr ""
 
-#: src/mainwidget.cpp:1112
+#: src/mainwidget.cpp:1121
 #, kde-format
 msgid "<qt>Are you sure you want to delete the selected article?</qt>"
 msgid_plural ""
@@ -2183,13 +2184,13 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/mainwidget.cpp:1119
+#: src/mainwidget.cpp:1128
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Article"
 msgstr ""
 
-#: src/mainwidget.cpp:1301
+#: src/mainwidget.cpp:1310
 #, kde-format
 msgid "Networking is available now."
 msgstr ""
