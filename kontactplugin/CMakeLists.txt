@@ -20,6 +20,10 @@ target_link_libraries(
     KPim6::KontactInterface
     Qt::DBus
 )
+if(ECM_ENABLE_SANITIZERS MATCHES "undefined")
+    # Akregator::Part lives in a MODULE we can't link to, so its typeinfo is unavailable
+    target_compile_options(kontact_akregatorplugin PRIVATE -fno-sanitize=vptr)
+endif()
 if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
     set_target_properties(
         kontact_akregatorplugin

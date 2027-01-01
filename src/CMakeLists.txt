@@ -67,6 +67,10 @@ target_link_libraries(
     KPim6::PimCommon
     KF6::Syndication
 )
+if(ECM_ENABLE_SANITIZERS MATCHES "undefined")
+    # Akregator::Part lives in a MODULE we can't link to, so its typeinfo is unavailable
+    target_compile_options(akregator PRIVATE -fno-sanitize=vptr)
+endif()
 if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
     set_target_properties(
         akregator
@@ -275,6 +279,10 @@ target_link_libraries(
         KPim6::WebEngineViewer
         KF6::TextAddonsWidgets
 )
+if(ECM_ENABLE_SANITIZERS MATCHES "undefined")
+    # AbstractMatcher is defined in the akregatorpart MODULE, so its typeinfo is unavailable
+    target_compile_options(akregatorprivate PRIVATE -fno-sanitize=vptr)
+endif()
 if(TARGET KF6::TextEditTextToSpeech)
     target_link_libraries(akregatorprivate PRIVATE KF6::TextEditTextToSpeech)
 endif()
