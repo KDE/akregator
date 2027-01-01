@@ -1,0 +1,2117 @@
+<?xml version="1.0" ?>
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN" "dtd/kdedbx45.dtd" [
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+]>
+
+<book id="akregator" lang="&language;">
+
+<bookinfo id="akregatorinfo">
+<title
+>&akregator; El Kitabı</title>
+
+<authorgroup>
+
+<author
+><firstname
+>Frank</firstname
+> <surname
+>Osterfeld</surname
+> <affiliation
+><address
+><email
+>frank.osterfeld@kdemail.net</email>
+</address
+></affiliation>
+</author>
+<author
+><firstname
+>Anne-Marie</firstname
+> <surname
+>Mahfouf</surname
+> <affiliation
+><address
+>&Anne-Marie.Mahfouf.mail; </address
+></affiliation>
+</author>
+<author
+><firstname
+>Blagovest</firstname
+> <surname
+>Petrov</surname
+> <affiliation
+><address
+><email
+>blagovest@petrovs.info</email>
+</address
+></affiliation>
+</author>
+
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+<copyright>
+<year
+>2006</year>
+<holder
+>Frank Osterfeld</holder>
+</copyright>
+<copyright>
+<year
+>2006</year>
+<holder
+>&Anne-Marie.Mahfouf;</holder>
+</copyright>
+
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>2026‒07‒15</date>
+<releaseinfo
+>Uygulamalar 26.12</releaseinfo>
+
+<!-- Abstract about this handbook -->
+
+<abstract>
+<para
+>&akregator;, <acronym
+>RSS</acronym
+> ve diğer çevrim içi haber beslemelerini okumaya yarayan bir programdır. </para>
+</abstract>
+
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>Akregator</keyword>
+</keywordset>
+
+</bookinfo>
+
+<chapter id="introduction">
+<title
+>Giriş</title>
+
+<sect1 id="what-is-akregator">
+<title
+>&akregator; Nedir?</title>
+
+<para
+>&akregator;, çevrim içi haber beslemelerini okumak için bir &kde; uygulamasıdır. Beslemeleri okumak ve yönetmek için güçlü, kullanıcı dostu bir arayüzü vardır.</para>
+
+<para
+>&akregator;, beslemelerin sağladığı haber ögelerini görüntülemek için hafif ve hızlı bir programdır; <acronym
+>RSS</acronym
+> ve Atom beslemelerinin yaygın olarak kullanılan tüm sürümlerini destekler. Arayüzü e-posta programlarınınkine benzer; bu nedenle kullanıcıya çok tanıdık geleceği umulur. Yararlı özellikleri arasında yazı başlıkları içinde arama, beslemeleri klasörlerde yönetme ve arşivleme tercihlerini ayarlama bulunur. Beslemeler, e-postalara benzer biçimde görüntülenebilir. Bir beslemeyle ilgili web siteleri, &akregator; uygulamasının gömülü tarayıcısında gösterilebilir veya kullanıcının seçimine göre dış bir tarayıcıda açılabilir.</para>
+</sect1>
+
+<sect1 id="rss-and-atom-feeds">
+<title
+><acronym
+>RSS</acronym
+> ve Atom beslemeleri</title>
+
+<para
+><acronym
+>RSS</acronym
+> (Really Simple Syndication – Gerçekten Basit Dağıtım), haberleri veya yazıları makinece okunabilir biçimde yayımlamak için kullanılan, &XML; tabanlı bir biçimdir. <acronym
+>RSS</acronym
+> veya Atom dosyasına besleme de denir. Bu tür beslemeleri okumak için kullanılabilen programa besleme okuyucusu veya toplayıcı (aggregator) denir; uygulamanın adı olan &akregator; da buradan gelir.</para>
+
+<para
+>&akregator;, yeni ögeleri beslemeden kendiliğinden çıkarır ve kullanıcıya insanca okunabilir biçimde gösterir. Böylece kullanıcı, yeni bilgi olup olmadığını artık elle denetlemesi gerekmediğinden düzenli ziyaret ettiği web sitelerinde zaman kazanabilir.</para>
+<para
+><acronym
+>RSS</acronym
+>, birbiriyle uyumlu olmayan farklı sürümlerde bulunur (bu duruma rakip şirketler neden olmuştur): <acronym
+>RSS</acronym
+> 0.9, <acronym
+>RSS</acronym
+> 1.0 ve <acronym
+>RSS</acronym
+> 2.0. Atom da web günlüğü yazarlarının ve haber sitelerinin gereksinimlerine uyacak biçimde yeniden tasarlanmış, &XML; tabanlı bir besleme dilidir. Atom, <acronym
+>RSS</acronym
+> beslemelerinin yerini almaya ve farklı <acronym
+>RSS</acronym
+> sürümlerindeki uyumsuzluklardan doğan belirsizliği gidermeye çalışır.</para>
+
+</sect1>
+
+</chapter>
+
+<chapter id="quick-start">
+<title
+>&akregator; Uygulamasına Tez Başlangıç</title>
+
+<para
+>Bu bölüm, &akregator; kullanmaya nasıl başlayacağınızı açıklar. Kullanıcı arayüzünü anlatır ve listeye kendi beslemenizi nasıl ekleyeceğinizi gösterir. Bu bölüm, özellikle genel <acronym
+>RSS</acronym
+>/Atom ve besleme toplayıcı kavramına henüz aşina değilseniz ilginizi çekecektir. </para>
+
+<sect1 id="main-window">
+<title
+>Ana Pencere</title>
+<!--part of kontact
+say how to start it -->
+<para
+>&akregator; uygulamasını ilk kez başlattığınızda ana penceresini görürsünüz: <screenshot>
+<screeninfo
+>&akregator; ana penceresi</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="main-window.png" format="PNG"/></imageobject>
+<textobject
+><phrase
+>&akregator; ana penceresi</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+</para>
+
+<para
+>Ana pencere; besleme listesi, yazı listesi ve yazı görüntüleyicisinden oluşur. </para>
+<para
+>Besleme listesi soldadır. Ağaçta, seçebileceğiniz haber beslemeleri vardır. Haber beslemesi, yazılardan oluşan bir koleksiyondur; örneğin bir haber sitesinin son haberleri veya bir blog’un yeni girdileri. Varsayılan liste, &kde; projesiyle ilgili beslemeler içerir; ancak elbette kendi beslemelerinizi ekleyebilir ve ilgilenmediklerinizi kaldırabilirsiniz. </para>
+<para
+>Sağ üstte yazı listesi bulunur. Besleme listesinde seçili beslemenin tüm yazılarını içerir (boşsa önce beslemeyi almanız gerekir). Liste, yazıların başlıklarını ve yayımlandıkları tarihi gösterir. Varsayılan olarak en yeni yazılar en üsttedir. <screenshot>
+<screeninfo
+>Yazı listesi</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="main-window2.png" format="PNG"/></imageobject>
+<textobject
+><phrase
+>Bir beslemenin yazı listesi</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+</para>
+<para
+>Bir yazı seçerseniz pencerenin sağ altındaki yazı görüntüleyicisinde görüntülenir. Beslemeye bağlı olarak yalnızca bir başlık, kısa bir özet veya yazının tam içeriğini içerir. <screenshot>
+<screeninfo
+>Planet &kde;’den bir yazı okuma</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="main-window4.png" format="PNG"/></imageobject>
+<textobject
+><phrase
+>Planet &kde;’den bir yazı okuma</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+</para>
+</sect1>
+
+<sect1 id="add-feed">
+<title
+>Besleme Ekleme</title>
+<para
+>&akregator;, size &kde; ile ilgili bazı varsayılan beslemeler sağlar; elbette büyük olasılıkla kendi beslemelerinizi eklemek istersiniz. Düzenli ziyaret ettiğiniz haber siteleri iyi adaylardır.</para>
+
+<itemizedlist>
+<listitem
+><para
+><guimenu
+>Besleme</guimenu
+> menüsüne gidip <guimenuitem
+>Besleme Ekle…</guimenuitem
+> ögesini seçin veya varsayılan klavye kısayolunu (<keycap
+>Ekle</keycap
+>) kullanın. <guilabel
+>Besleme URL’si</guilabel
+> etiketli bir girdi satırı olan aşağıdaki iletişim kutusu görünür. <screenshot>
+<screeninfo
+>Yeni bir besleme ekle</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="add-feed.png" format="PNG"/></imageobject>
+<textobject
+><phrase
+>Yeni bir besleme ekle</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+</para
+></listitem>
+
+<listitem
+><para
+><guilabel
+>Besleme URL’si</guilabel
+> yanındaki satır düzenleyiciye <userinput
+>planet.ubuntu.com</userinput
+> veya <userinput
+>http://planet.ubuntu.com</userinput
+> yazın ve <guibutton
+>Tamam</guibutton
+> düğmesine tıklayın. </para
+></listitem>
+<listitem
+><para
+>Besleme ayarları iletişim kutusu görünür ve varsayılan seçenekleri değiştirebilirsiniz. Besleme ayarlarından memnun kaldığınızda yeniden <guibutton
+>Tamam</guibutton
+> düğmesine tıklayın. <screenshot>
+<screeninfo
+>Besleme özellikleri iletişim kutusu</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="add-feed2.png" format="PNG"/></imageobject>
+<textobject
+><phrase
+>Besleme özellikleri iletişim kutusu</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+</para
+></listitem>
+<listitem
+><para
+>Planet Ubuntu artık besleme listenize eklendi. </para
+> </listitem>
+</itemizedlist>
+<para
+>İlginç beslemeleri bulup eklemenin birçok başka yolu vardır. &kde; içinde &konqueror; ile gezinilen web sitelerinde uyumlu bir haber beslemesi algılanırsa sağ altta tanıdık <quote
+>RSS</quote
+> simgesi <inlinemediaobject
+> <imageobject
+> <imagedata fileref="feed.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> görüntülenir. Simgeye sol tıklayıp <guimenuitem
+>Beslemeyi &akregator; Uygulamasına Ekle</guimenuitem
+> ögesini seçmeniz yeterlidir: <screenshot
+> <screeninfo
+>Beslemeleri &konqueror; aracılığıyla kendiliğinden bulma</screeninfo
+> <mediaobject
+> <imageobject
+><imagedata fileref="konq2.png" format="PNG"/></imageobject
+> <textobject
+><phrase
+>Beslemeleri &konqueror; aracılığıyla kendiliğinden bulma</phrase
+></textobject
+> </mediaobject
+> </screenshot
+> Bu <quote
+>RSS</quote
+> veya bu simgenin<inlinemediaobject
+> <imageobject
+> <imagedata fileref="rss.png" format="PNG"/> </imageobject
+> </inlinemediaobject
+> bulunduğu sayfalarda, simgeye sağ tıklayın ve bağlam menüsünden <guimenuitem
+>Bağlantı Adresini Kopyala</guimenuitem
+> ögesini seçin: <screenshot>
+      <screeninfo
+>Beslemeleri &konqueror; aracılığıyla kendiliğinden bulma</screeninfo>
+      <mediaobject>
+        <imageobject
+><imagedata fileref="konq.png" format="PNG"/></imageobject>
+        <textobject
+><phrase
+>Beslemeleri &konqueror; aracılığıyla kendiliğinden bulma</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+</para>
+<para
+>&akregator; uygulamasına geçin, <guimenuitem
+>Besleme Ekle…</guimenuitem
+> ögesini seçin; <guilabel
+>Besleme URL’si</guilabel
+> alanı bağlantı adresiyle doldurulur. </para>
+
+<para
+>Bu yordamlarla eklenen tüm beslemeler, besleme listesindeki <guilabel
+>İçe Aktarılan Beslemeler</guilabel
+> klasörünün altında görünür; oradan farenizi kullanarak onları farklı bir klasöre sürükleyebilirsiniz. </para>
+</sect1>
+
+<sect1 id="creating-folder">
+<title
+>Klasör Oluşturma</title>
+<para
+>Kendi beslemelerinizi ekledikten sonra onları sıralanmamış bırakmak yerine bir biçimde gruplandırmak isteyebilirsiniz. Öyleyse az önce eklediğimiz Planet Ubuntu beslemesi için bir klasör oluşturalım:</para>
+<itemizedlist>
+<listitem
+><para
+>Yeni klasörün üst klasörünü seçin. Bu örnekte <guilabel
+>Tüm Beslemeler</guilabel
+> ögesini seçiyoruz. </para
+></listitem>
+<listitem
+><para
+><menuchoice
+><guimenu
+>Besleme</guimenu
+> <guimenuitem
+>Yeni Klasör…</guimenuitem
+></menuchoice
+> ögesini açın. Satır düzenleyiciye <userinput
+>Haberler</userinput
+> (veya besleme kategorisi için daha uygun bir ad) yazın ve <guibutton
+>Tamam</guibutton
+> düğmesini seçin. <screenshot>
+<screeninfo
+>Yeni Klasör iletişim kutusu</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="add-folder.png" format="PNG"/></imageobject>
+<textobject
+><phrase
+>Yeni Klasör iletişim kutusu</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+</para
+> </listitem>
+<listitem
+><para
+>Artık Planet Ubuntu beslemesini yeni klasöre sürükleyebilirsiniz. <screenshot>
+<screeninfo
+>Besleme listesindeki Haberler klasörü</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="add-folder2.png" format="PNG"/></imageobject>
+<textobject
+><phrase
+>Besleme listesindeki Haberler klasörü</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+</para
+> </listitem>
+</itemizedlist>
+</sect1>
+
+<sect1 id="browsing-inside">
+<title
+>&akregator; İçinde Gezinme</title>
+<para
+>Besleme yazılarını okurken çoğu zaman yazının ait olduğu web sayfasını okumak isteyebilirsiniz: Bazı yazılar asıl içeriği değil, yalnızca başlığı içerir. Bu durumda yazının tamamını okumak için web sayfasını ziyaret etmeniz gerekir. Bir yazı bir web sitesine bağlantı veriyor da olabilir veya bir blog okuyor ve bir girdiye yorum yapmak istiyor olabilirsiniz. Bu gibi durumlar için &akregator; basit bir web tarayıcısı içerir. Yazı görüntüleyicisinde bir bağlantıyı izlediğinizde &akregator;, varsayılan olarak bağlantıyı yeni sekmede açar.</para>
+<note
+><para
+>&akregator; içindeki tarayıcının, sık kullandığınız web tarayıcısının yerini alması amaçlanmamıştır. Yazı okumak, onlara yorum yapmak veya bir bağlantıyı tezce izlemek içindir; web’de genel olarak gezinmek için değildir. Tam donanımlı web tarayıcılarının sunduğu birçok özellikten yoksundur.</para
+></note>
+</sect1>
+</chapter>
+
+<chapter id="online-accounts">
+<title
+>Çevrim İçi Hesaplar</title>
+
+<para
+>&akregator;, tek tek beslemelere abone olmanın yanı sıra bir çevrim içi besleme okuyucu hizmetine bağlanabilir ve oradaki abonelikleri yansılayabilir. Şu anda bir hesap türü desteklenmektedir: kendiniz barındırabileceğiniz bir besleme okuyucusu olan <ulink url="https://miniflux.app/"
+>Miniflux</ulink
+>. Bir hesap ayarlandığında &akregator;, sunucudaki kategorileri ve beslemeleri yansılayan <quote
+><replaceable
+>hesap adı</replaceable
+> (Miniflux)</quote
+> adında bir klasör oluşturur. Yazılar, beslemeler doğrudan indirilmek yerine hizmetin <acronym
+>API</acronym
+>’si aracılığıyla alınır ve okunma durumu her iki yönde eşzamanlanır.</para>
+
+<sect1 id="adding-online-account">
+<title
+>Çevrim İçi Hesap Ekleme</title>
+
+<para
+>Hesap sihirbazını açmak için <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Çevrim İçi Hesap Ekle…</guimenuitem
+></menuchoice
+> ögesini seçin. İlk sayfada hesap türünü seçin. İkinci sayfa, seçili türün ayarlarını içerir. Miniflux hesabı için bunlar şunlardır:</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Hesap adı</guilabel
+></term>
+<listitem
+><para
+>Seçeceğiniz bir ad. Besleme listesindeki hesap klasörü için kullanılır ve sonradan değiştirilemez.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Sunucu URL’si</guilabel
+></term>
+<listitem
+><para
+>Miniflux sunucunuzun adresi, örneğin <userinput
+>https://miniflux.example.com</userinput
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>API jetonu</guilabel
+></term>
+<listitem
+><para
+>Miniflux kullanıcınız için bir <acronym
+>API</acronym
+> jetonu. Miniflux web arayüzünde <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>API Anahtarları</guimenuitem
+></menuchoice
+> altında bir tane oluşturabilirsiniz. &akregator;, jetonu düz metin dosyasında değil sistem cüzdanında depolar.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Sihirbazı bitirmeden önce sunucu adresini ve jetonu doğrulamak için <guibutton
+>Bağlantıyı Sına</guibutton
+> düğmesini kullanın. Sihirbaz bittikten sonra &akregator;, kategorileri ve beslemeleri sunucudan alır ve okunmamış yazıları içe aktarmaya başlar.</para>
+</sect1>
+
+<sect1 id="online-account-sync">
+<title
+>Eşzamanlama Nasıl Çalışır?</title>
+
+<para
+>Çevrim içi hesabın beslemeleri, <link linkend="general-tab"
+>Genel</link
+> ayarlarında yapılandırılan aralıklarla yenilenir ve okunmamış yazılar sunucudan alınır. Kullanıcı arayüzünün yanıt verir durumda kalması için her yenilemede besleme başına en çok en yeni 1.000 okunmamış yazı içe aktarılır.</para>
+
+<para
+>Bir yazıyı okundu veya okunmadı olarak imlediğinizde değişiklik, art arda birkaç yazı okumak tek bir istekle sonuçlansın diye kısa bir gecikmeden sonra sunucuya geri gönderilir. Bir yazıyı <quote
+>Önemli</quote
+> olarak imlemek, sunucuda o yazının yıldızını (yer imini) açıp kapatır.</para>
+</sect1>
+
+<sect1 id="managing-online-accounts">
+<title
+>Hesapları Yönetme</title>
+
+<para
+>Çevrim içi hesaplar, yapılandırma iletişim kutusunun <link linkend="accounts-tab"
+>Hesaplar</link
+> sayfasında yönetilir; hesaplar burada eklenebilir, değiştirilebilir ve kaldırılabilir. Var olan bir hesabın sunucu adresi ve <acronym
+>API</acronym
+> jetonu değiştirilebilir; değişiklik hemen etkili olur ve yeni bir eşzamanlamayı tetikler.</para>
+
+<para
+>Bir hesabı kaldırmak; besleme listesindeki klasörünü, yapılandırmasını ve depolanan kimlik bilgilerini siler. Sunucudaki hesap ve yazılar etkilenmez. Hesabın klasörünü doğrudan besleme listesinden silmek de aynı etkiyi yapar.</para>
+</sect1>
+</chapter>
+
+<chapter id="configuration">
+<title
+>&akregator; Yapılandırması</title>
+<para
+>&akregator; seçeneklerinin çoğu, &akregator; yapılandırma iletişim kutusunda listelenir. Yapılandırma iletişim kutusu menüde <menuchoice
+> <guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>&akregator; Uygulamasını Yapılandır…</guimenuitem
+> </menuchoice
+> altında bulunur.</para>
+<sect1 id="general-tab">
+<title
+>Genel</title>
+<para
+>Genel sekmesi, &akregator; uygulamasının temel ve başka bir kategoriye girmeyen seçeneklerini içerir.</para>
+<screenshot>
+<screeninfo
+>Genel sekmesi</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="general-tab.png" format="PNG"/></imageobject>
+<textobject
+><phrase
+>Genel sekmesi</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Genel</guilabel
+></term>
+<listitem>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Sistem tepsisi simgesini göster</guilabel
+></term>
+<listitem
+><para
+>&akregator; simgesini sistem tepsisinde görüntüler.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Görev çubuğunda okunmamış yazıları göster</guilabel
+></term>
+<listitem
+><para
+>Okunmamış yazı sayısının sistem görev çubuğu ögesinde gösterilip gösterilmeyeceğini belirler.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Okunmamış yazı olan beslemeleri gizle</guilabel
+></term>
+<listitem
+><para
+>İşaretlenirse okunmamış yazısı olmayan beslemeleri gizler.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Beslemeleri yerlerine kilitle</guilabel
+></term>
+<listitem
+><para
+>İşaretlenirse beslemelerin listede taşınmasını önler; tüm beslemeler bulundukları yere kilitlenir.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Okunmamış yazı içeren klasörleri kendiliğinden genişlet</guilabel
+></term>
+<listitem
+><para
+>İşaretlenirse okunmamış yazı içeren klasörleri kendiliğinden genişletir.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Tüm haberler için bildirimleri kullan</guilabel
+></term>
+<listitem
+><para
+>Tüm beslemeler için genel bildirimleri ayarlar. Bu ayar, her beslemenin kendi bildirim değerini geçersiz kılar. Etkinleştirildiğinde &akregator;, herhangi bir beslemede alınan tüm yeni yazıları size bildirir. Bildirimleri beslemelerin tümü için değil, yalnızca bazıları için etkinleştirmek istiyorsanız bu seçeneği devre dışı bırakın ve bildirimleri, ilgili beslemenin özellikler iletişim kutusunu kullanarak her besleme için ayrı ayrı etkinleştirin.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Aralıklarla almayı etkinleştir</guilabel
+></term>
+<listitem
+><para
+>Bunun işareti kaldırılırsa aralıklı denetim devre dışı kalır. İşaretlenirse &akregator; uygulamasının yeni besleme girdilerini kendiliğinden denetleyeceği aralığı <guilabel
+>Yazı beslemerini alma sıklığı</guilabel
+> içinde ayarlayabilirsiniz. Yazı almanın trafik oluşturduğunu ve bu nedenle okuduğunuz beslemeyi barındıran sağlayıcı için masraflı olabileceğini unutmayın. Beslemeyi pek sık almayı denerseniz bazı siteler bilgisayarınızdan gelen bağlantıları engelleyebilir bile. Genel olarak 30 dakika iyi bir seçimdir. </para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Yazı beslemelerini alma sıklığı</guilabel
+></term>
+<listitem
+><para
+>Bu, <guilabel
+>Aralıklarla almayı etkinleştir</guilabel
+> işaretlendiğinde etkinleşir. Beslemelerin yeni yazılar için hangi zaman aralığından sonra denetleneceğini belirtebilirsiniz. Varsayılan 30 dakikadır.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Başlangıç</guilabel
+></term>
+<listitem>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Başlarken tüm beslemeleri okundu olarak imle</guilabel
+></term>
+<listitem
+><para
+>Etkinleştirildiğinde &akregator;, başlatılınca tüm yazıları okundu olarak imler.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Açılışta tüm beslemeleri al</guilabel
+></term>
+<listitem
+><para
+>Etkinleştirildiğinde &akregator;, başladıktan hemen sonra tüm beslemeleri alır.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Ağ</guilabel
+></term>
+<listitem>
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Tarayıcı ön belleğini kullan (ağ trafiğini azaltır)</guilabel
+></term>
+<listitem
+><para
+>Etkinleştirildiğinde beslemeler güncellenirken &kde; genelindeki tarayıcı ön belleği ayarları kullanılır. &kde; genelindeki tarayıcı ön belleğini, &konqueror; yapılandırma iletişim kutusunda yapılandırabilirsiniz.</para>
+<note
+><para
+>Bu seçeneği olabildiğince etkin bırakmalısınız. Seçeneği devre dışı bırakmak ağ trafiğini artırır. Ön bellek kullanmayan toplayıcıların neden olduğu trafik, sağlayıcıların masrafını artırır ve gelecekte sunulan besleme sayısını azaltabilir.</para
+></note>
+</listitem>
+</varlistentry>
+</variablelist>
+</listitem>
+</varlistentry>
+</variablelist>
+
+</sect1>
+
+<sect1 id="accounts-tab">
+<title
+>Hesaplar</title>
+<para
+>Hesaplar sayfası, yapılandırılmış <link linkend="online-accounts"
+>çevrim içi hesapları</link
+> türleriyle birlikte listeler.</para>
+<variablelist>
+<varlistentry>
+<term
+><guibutton
+>Ekle…</guibutton
+></term>
+<listitem
+><para
+><link linkend="adding-online-account"
+>Çevrim İçi Hesap Ekle</link
+> sihirbazını açar.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guibutton
+>Değişiklik Yap…</guibutton
+></term>
+<listitem
+><para
+>Sunucu adresini veya <acronym
+>API</acronym
+> jetonunu değiştirmek için seçili hesabın ayarlarını açar.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guibutton
+>Kaldır</guibutton
+></term>
+<listitem
+><para
+>Seçili hesabı, besleme listesindeki klasörü ve depolanan kimlik bilgileriyle birlikte kaldırır. Sunucu etkilenmez.</para
+></listitem>
+</varlistentry>
+</variablelist>
+</sect1>
+
+<sect1 id="adblock-tab">
+<title
+>URL Kesicisi</title>
+<para
+>&akregator;, bir dizi süzgeçle eşleşen web sayfalarındaki görselleri veya çerçeveleri değiştirecek veya kaldıracak biçimde yapılandırılabilir.</para>
+
+<screenshot>
+<screeninfo
+>URL Kesicisi sekmesi</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="interceptor-tab.png" format="PNG"/></imageobject>
+<textobject
+><phrase
+>URL Kesicisi sekmesi</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<para
+>Bu özelliğin ayrıntılı açıklaması için bkz. <ulink url="help:/kcontrol/khtml-adblock"
+>AdBlock Süzgeçleri</ulink
+>. </para>
+</sect1>
+
+<sect1 id="archive-tab">
+<title
+>Arşiv</title>
+<para
+>Yazıları arşivlemek, yazıların bağlantılarını depolamak anlamına gelir. Burada depolanan yazı sayısını ve arşivleme için kullanılan yöntemi sınırlayabilirsiniz. Bu ayarlar, &akregator; içindeki tüm beslemeler tarafından kullanılan genel ayarlardır. Bir besleme için özel bir ayar kullanmak istiyorsanız bunu, ilgili beslemenin özellikler iletişim kutusundaki arşiv sekmesinde ayarlayabilirsiniz.</para>
+<screenshot>
+<screeninfo
+>Arşiv sekmesi</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="archive-tab.png" format="PNG"/></imageobject>
+<textobject
+><phrase
+>Arşiv sekmesi</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Varsayılan Arşiv Ayarları</guilabel
+></term>
+<listitem>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Tüm yazıları sakla</guilabel
+></term>
+<listitem
+><para
+>Tüm yazılar sonsuza dek saklanır.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Arşiv boyutunu sınırla</guilabel
+></term>
+<listitem
+><para
+>Yazı sayısı seçilen sınırı aşarsa en eski yazılar silinir. Yazılar sayılırken imlenen yazıların yok sayıldığını unutmayın: Sınırınız 500 ise ve 510 imlenmemiş, 50 imlenmiş yazınız varsa &akregator;, imlenmiş 50 yazıyı yok sayar ve yalnızca en eski 10 imlenmemiş yazıyı siler. Dolayısıyla bu örnekte 550 yazı saklanır.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Bu tarihten eski yazıları sil</guilabel
+></term>
+<listitem
+><para
+>Belirtilen gün sayısından daha eski yazılar, saklama imleri ayarlanmamışsa arşivden silinir. &akregator;, süresi dolan yazıları başlangıçta ve ardından saatte bir denetler; bu nedenle süre dolumu gecikebilir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Arşivlemeyi kapat</guilabel
+></term>
+<listitem
+><para
+>Hiçbir yazı depolanmaz; &akregator; uygulamasından çıkılırken tüm yazılar atılır.</para
+> </listitem>
+</varlistentry>
+</variablelist>
+
+
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Önemli yazılar zaman aşımına uğramasın</guilabel
+></term>
+<listitem
+><para
+>Bir yazıya sağ tıklamak, yazıyı Önemli olarak imleyebileceğiniz bir bağlam menüsü açar. Önemli olarak imlenen yazıların süresi dolmaz; saklanırlar.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+</sect1>
+<sect1 id="appearance-tab">
+<title
+>Görünüş</title>
+<para
+>Bu sayfada yazı görüntüleyicisinin ve tarayıcı sekmelerinin görünüşünü yapılandırabilirsiniz. Kullanılacak renkleri, yazı tipi boyutlarını ve ailelerini belirtebilirsiniz. </para>
+<screenshot>
+<screeninfo
+>Görünüş sekmesi</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="appearance-tab.png" format="PNG"/></imageobject>
+<textobject
+><phrase
+>Görünüş sekmesi</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Yazı Listesi Renkleri</guilabel
+></term>
+<listitem
+><para
+><guilabel
+>Özel renkler kullan</guilabel
+> ögesini seçmek, <guilabel
+>Okunmamış yazılar</guilabel
+> ve <guilabel
+>Yeni Yazılar</guilabel
+> için kendi renklerinizi seçmenizi sağlar.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Yazı Tipi Puntosu</guilabel
+></term>
+<listitem>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>En küçük yazı tipi puntosu</guilabel
+></term>
+<listitem
+><para
+>Yazı görüntüleyicisi için en küçük boyutu ayarlar.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Orta yazı tipi puntosu</guilabel
+></term>
+<listitem
+><para
+>Yazı görüntüleyicisi için varsayılan yazı tipi boyutunu ayarlar.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Yazı Tipleri</guilabel
+></term>
+<listitem>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Standart yazı tipi</guilabel
+></term>
+<listitem
+><para
+>Yazı görüntüleyicisinde içerik, orta yazı tipi puntosunda standart yazı tipi kullanılarak sunulur. Standart yazı tipini değiştirirseniz değişiklik, yazı görüntüleyicisine uygulanır.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Sabit yazı tipi</guilabel
+></term>
+<listitem
+><para
+>Yazı, yazı görüntüleyicisinde eş aralıklı bir yazı tipi kullanıyorsa içerik bu yazı tipi ailesiyle, orta yazı tipi puntosunda sunulur. </para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Serif yazı tipi</guilabel
+></term>
+<listitem
+><para
+>Yazı, serif yazı tipleri kullanıyorsa bunlar burada seçtiğiniz aileyle, orta yazı tipi puntosunda sunulur.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Sans serif yazı tipi</guilabel
+></term>
+<listitem
+><para
+>Yazı, sans serif yazı tipleri kullanıyorsa bunlar burada seçtiğiniz aileyle, orta yazı tipi puntosunda sunulur.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Bağlantıların altını çiz</guilabel
+></term>
+<listitem
+><para
+>Bağlantıların varsayılan olarak altının çizili olmasını istiyorsanız bunu işaretleyin.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+</sect1>
+<sect1 id="browser-tab">
+<title
+>Tarayıcı</title>
+<para
+>Bu sekme, iç tarayıcı sekmelerinin davranışını özelleştirmenizi sağlar.</para>
+<screenshot>
+<screeninfo
+>Tarayıcı sekmesi</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="browser-tab.png" format="PNG"/></imageobject>
+<textobject
+><phrase
+>Tarayıcı sekmesi</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Sol fare tıklaması</guilabel
+></term>
+<listitem
+><para
+>Sol fare tıklaması eylemi için üç eylem seçebilirsiniz: <guilabel
+>Sekmede Aç</guilabel
+> (bağlantıyı bir sekmede açar ve bu sekmeyi odağa alır), <guilabel
+>Arka Plan Sekmesinde Aç</guilabel
+> (bağlantıyı bir sekmede açar; ancak geçerli sekmeyi odakta tutar) ve yazıyı varsayılan tarayıcınızla yeni bir pencerede açmak için <guilabel
+>Dış Tarayıcıda Aç</guilabel
+>.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Fare orta düğmesi tıklaması</guilabel
+></term>
+<listitem
+><para
+>Yukarıdaki gibi, farenin orta düğmesine tıklama için üç eylemden birini ayarlayabilirsiniz.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Dış Tarayıcı Kullanımı</guilabel
+></term>
+<listitem>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Varsayılan web tarayıcısını kullan</guilabel
+></term>
+<listitem
+><para
+>Bu işaretlenirse &akregator;, &systemsettings; içinde ayarladığınız web tarayıcısını kullanır. Orada neyi ayarladığınıza bağlı olarak bu, &kde; varsayılanı olan &konqueror; veya başka bir tarayıcı olabilir.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Bu komutu kullan</guilabel
+></term>
+<listitem
+><para
+>&akregator; için &kde; varsayılanınızdan farklı bir web tarayıcısı kullanabilirsiniz. Bunu yapmak istiyorsanız bu seçeneği işaretleyin ve $<envar
+>PATH</envar
+> içinde bulunması koşuluyla tarayıcının komutunu girin.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Sekmeler</guilabel
+></term>
+<listitem>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Sekme çubuğunu her zaman göster</guilabel
+></term>
+<listitem
+><para
+>Bu seçenek işaretlenirse yalnızca bir sekme açık olsa bile sekme çubuğu her zaman gösterilir. Bu, doğrudan sekme çubuğundan sekme oluşturmanızı sağlar. Aksi takdirde sekme çubuğu yalnızca birkaç sekme açıkken gösterilir.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Her sekme için bir kapatma düğmesi göster</guilabel
+></term>
+<listitem
+><para
+>Bu seçenek işaretlenirse farenizi sekme başlığının sol tarafına götürdüğünüzde kapatma düğmesi görünür; böylece sekmeleri daha kolay kapatabilirsiniz.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Bağlantıları yeni pencere yerine yeni sekmede aç</guilabel
+></term>
+<listitem
+><para
+>İşaretlenirse &akregator;, normalde yeni bir pencerede (dış tarayıcıda) açılacak bir bağlantıyı bunun yerine yeni bir sekmede açar.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Güvenlik</guilabel
+></term>
+<listitem>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>URL’leri Google’ın Güvenli Gezinme API’sini kullanarak doğrula</guilabel
+></term>
+<listitem
+><para
+>Bu seçenek işaretlenirse &URL;’leri Google’ın sürekli güncellenen güvensiz web kaynakları listeleriyle karşılaştırmak için <ulink url="https://safebrowsing.google.com/"
+>Google Güvenli Gezinme</ulink
+> API’si kullanılır. Güvensiz web kaynaklarına örnek olarak sosyal mühendislik siteleri (oltalama ve aldatıcı siteler) ile kötücül veya istenmeyen yazılım barındıran siteler verilebilir.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>JavaScript’i etkinleştir</guilabel
+></term>
+<listitem
+><para
+>İşaretlenirse &akregator;, web kaynaklarını işlerken &javascript; kullanır. &javascript; kullanımının çeşitli <ulink url="https://en.wikipedia.org/wiki/JavaScript#Security"
+>güvenlik etkileri</ulink
+> vardır.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Çeşitli</guilabel
+></term>
+<listitem>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Erişim Düğmesi Etkin</guilabel
+></term>
+<listitem
+><para
+>Bu bir erişilebilirlik seçeneğidir. İşaretlendiğinde &akregator;, web sayfasının belirli bir ögeye atlamak için kullanılan klavye kısayolunu tanımlayan accessKey özelliğini işler.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+</listitem>
+</varlistentry>
+</variablelist>
+
+</listitem>
+</varlistentry>
+</variablelist>
+
+</sect1>
+<sect1 id="advanced-tab">
+<title
+>Gelişmiş</title>
+<para
+>Gelişmiş sekmesi, daha gelişmiş seçenekleri ayarlamanızı sağlar. Etkilerinden emin değilseniz varsayılanları olduğu gibi bırakabilirsiniz.</para>
+<screenshot>
+<screeninfo
+>Gelişmiş sekmesi</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="advanced-tab.png" format="PNG"/></imageobject>
+<textobject
+><phrase
+>Gelişmiş sekmesi</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Arşiv</guilabel
+></term>
+<listitem>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Arşivleme Arka Ucu</guilabel
+></term>
+<listitem
+><para
+>&akregator; şu anda yalnızca Metakit veri tabanını kullanmaktadır. </para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Yazı Listesi</guilabel
+></term>
+<listitem>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Şu kadar süreden sonra seçili yazıyı okundu olarak imle</guilabel
+></term>
+<listitem
+><para
+>Varsayılan 0 saniyedir; bu, bir yazıya tıkladığınız anda okundu olarak imleneceği anlamına gelir. Yazıların belirtilen saniye sonra okundu olarak imlenmesini seçebilirsiniz.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Beslemeler değiştirilirken arama çubuğunu sıfırla</guilabel
+></term>
+<listitem
+><para
+>Bu, besleme değiştirdiğinizde arama çubuğunu temizler.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+</listitem>
+</varlistentry>
+</variablelist>
+
+</sect1>
+</chapter>
+
+<chapter id="commands">
+<title
+>Komut Başvurusu</title>
+
+<sect1 id="akregator-mainwindow">
+<title
+>Menüler ve Kısayol Düğmeleri</title>
+
+<sect2>
+<title
+>Dosya Menüsü</title>
+
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Beslemeler İçe Aktar</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Besleme aboneliklerini içeren <quote
+>OPML Outlines</quote
+> dosyasını yüklemek için beslemeleri içe aktarma iletişim kutusunu <action
+>açar</action
+>. </para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Beslemeleri Dışa Aktar</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Farklı kaydet iletişim kutusunu <action
+>açar</action
+> ve beslemelerinizi ve klasör yapınızı <filename class="extension"
+>.opml</filename
+> dosyası olarak dışa aktarır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Çevrim İçi Hesap Ekle…</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>&akregator; uygulamasını Miniflux gibi bir çevrim içi besleme okuyucu hizmetine bağlamak için <link linkend="adding-online-account"
+>Çevrim İçi Hesap Ekle</link
+> sihirbazını <action
+>açar</action
+>.</para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>Q</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Çık</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>&akregator; uygulamasından <action
+>çıkar</action
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2>
+<title
+>Düzen Menüsü</title>
+
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycap
+>F2</keycap
+> </shortcut
+> <guimenu
+>Düzen</guimenu
+> <guimenuitem
+>Beslemeyi Düzenle…</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Özellikler iletişim kutusunda özelliklerini değiştirmek için geçerli beslemeyi <action
+>düzenler</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Alt;<keycap
+>Sil</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Düzen</guimenu
+> <guimenuitem
+>Beslemeyi Sil</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Geçerli beslemeyi <action
+>siler</action
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2>
+<title
+>Görünüm Menüsü</title>
+
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>1</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Normal Görünüm</guimenuitem
+></menuchoice
+>, <menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>2</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Geniş Ekran Görünüm</guimenuitem
+> </menuchoice
+> ve <menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>3</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Bütünleşik Görünüm</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>&akregator; için görünüm kipini <action
+>seçer</action
+>.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>+</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Görünüm</guimenu
+> <guimenuitem
+>Yazı Tipi Puntosunu Artır</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Yazı görüntüleyicisindeki yazı tipi boyutunu <action
+>artırır</action
+>.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>-</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Görünüm</guimenu
+> <guimenuitem
+>Yazı Tipi Puntosunu Azalt</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Yazı görüntüleyicisindeki yazı tipi boyutunu <action
+>azaltır</action
+>.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2>
+<title
+>Git Menüsü</title>
+
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycap
+>Sol Ok Düğmesi</keycap
+></shortcut
+> <guimenu
+>Git</guimenu
+> <guimenuitem
+>Önceki Yazı</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Yazı listesindeki önceki yazıya <action
+>gider</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycap
+>-</keycap
+></shortcut
+> <guimenu
+>Git</guimenu
+> <guimenuitem
+>Önceki Okunmamış Yazı</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Yazı listesindeki önceki okunmamış yazıya <action
+>gider</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycap
+>Sağ Ok Düğmesi</keycap
+></shortcut
+> <guimenu
+>Git</guimenu
+> <guimenuitem
+>Sonraki Yazı</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Yazı listesindeki sonraki yazıya <action
+>gider</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycap
+>+</keycap
+></shortcut
+> <guimenu
+>Git</guimenu
+> <guimenuitem
+>Sonraki Okunmamış Yazı</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Yazı listesindeki sonraki okunmamış yazıya <action
+>gider</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycap
+>P</keycap
+></shortcut
+> <guimenu
+>Git</guimenu
+> <guimenuitem
+>Önceki Besleme</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Besleme listesindeki önceki beslemeye <action
+>gider</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Alt;<keycap
+>-</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Git</guimenu
+> <guimenuitem
+>Önceki Okunmamış Besleme</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Besleme listesindeki önceki okunmamış beslemeye <action
+>gider</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycap
+>N</keycap
+></shortcut
+> <guimenu
+>Git</guimenu
+> <guimenuitem
+>Sonraki Besleme</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Besleme listesindeki sonraki beslemeye <action
+>gider</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Alt;<keycap
+>+</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Git</guimenu
+> <guimenuitem
+>Sonraki Okunmamış Besleme</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Besleme listesindeki sonraki okunmamış beslemeye <action
+>gider</action
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2>
+<title
+>Besleme Menüsü</title>
+
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycap
+>Ekle</keycap
+></shortcut
+> <guimenu
+>Besleme</guimenu
+> <guimenuitem
+>Besleme Ekle…</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Besleme Ekle iletişim kutusunu <action
+>açar</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Shift;<keycap
+>Ekle</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Besleme</guimenu
+> <guimenuitem
+>Yeni Klasör…</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Klasör Ekle iletişim kutusunu <action
+>açar</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>R</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Besleme</guimenu
+> <guimenuitem
+>Beslemeyi Okundu Olarak İmle</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Geçerli beslemeyi okundu olarak <action
+>imler</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl; &Shift;<keycap
+>R</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Besleme</guimenu
+> <guimenuitem
+>Tüm Beslemeleri Okundu Olarak İmle</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Tüm beslemeleri okundu olarak <action
+>imler</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycap
+>F5</keycap
+></shortcut
+> <guimenu
+>Besleme</guimenu
+> <guimenuitem
+>Beslemeleri Getir</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Geçerli beslemeyi <action
+>alır</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>L</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Besleme</guimenu
+> <guimenuitem
+>Tüm Beslemeleri Getir</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Tüm beslemeleri <action
+>alır</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycap
+>Vazgeç</keycap
+></shortcut
+> <guimenu
+>Besleme</guimenu
+> <guimenuitem
+>Almayı İptal Et</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>&akregator; uygulamasının besleme almasını <action
+>durdurur</action
+>.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2>
+<title
+>Yazı Menüsü</title>
+
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Shift;<keycap
+>Dönüş</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Yazı</guimenu
+> <guimenuitem
+>Sekmede Aç</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Geçerli yazıyı &akregator; içinde bir sekmede <action
+>açar</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycap
+>Dönüş</keycap
+></shortcut
+> <guimenu
+>Yazı</guimenu
+> <guimenuitem
+>Arka Plan Sekmesinde Aç</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Geçerli yazıyı yeni bir sekmeye <action
+>yükler</action
+>; ancak o sekmeyi kendiliğinden etkinleştirmez. Bu, bir beslemede gezinip ilginç tüm yazıları arka plan sekmelerinde açmak ve sonra hepsini okumak için yararlıdır. </para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl; &Shift;<keycap
+>Dönüş</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Yazı</guimenu
+> <guimenuitem
+>Dış Tarayıcıda Aç</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Geçerli yazıyı dış bir tarayıcıda <action
+>açar</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>I</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Yazı</guimenu
+> <guimenuitem
+>Önemli Olarak İmle</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Geçerli yazıyı önemli olarak <action
+>imler</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Yazı</guimenu
+> <guimenuitem
+>Şöyle İmle</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Geçerli yazıyı Okundu <keycombo action="simul"
+>&Ctrl;<keycap
+>E</keycap
+></keycombo
+>, Yeni <keycombo action="simul"
+>&Ctrl;<keycap
+>N</keycap
+></keycombo
+> veya Okunmadı <keycombo action="simul"
+>&Ctrl;<keycap
+>U</keycap
+></keycombo
+> olarak <action
+>imler</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><shortcut
+><keycap
+>Sil</keycap
+></shortcut
+> <guimenu
+>Yazı</guimenu
+> <guimenuitem
+>Sil</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Geçerli yazıyı <action
+>siler</action
+>.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Yazı</guimenu
+> <guimenuitem
+>Bağlantı Adresini Gönder…</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Posta istemcinizi <action
+>açar</action
+> ve bağlantıyı postaya iliştirir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Yazı</guimenu
+> <guimenuitem
+>Dosya Gönder…</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Posta istemcinizi <action
+>açar</action
+> ve dosyayı postaya iliştirir. </para
+></listitem>
+</varlistentry>
+<!--FIXME not in kf5?
+<varlistentry>
+<term
+><menuchoice>
+<shortcut
+><keycombo
+action="simul"
+>&Ctrl;<keycap
+>S</keycap
+></keycombo
+></shortcut>
+<guimenu
+>Article</guimenu>
+<guimenuitem
+>Share Article</guimenuitem>
+</menuchoice
+></term>
+<listitem
+><para
+>Use this action you to share news
+ with your friends using the microblog services identi.ca and twitter.
+</para
+></listitem>
+</varlistentry>
+-->
+</variablelist>
+</sect2>
+
+<sect2>
+<title
+>Ayarlar ve Yardım Menüsü</title>
+
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>Tez Süzgeci Göster</guimenuitem
+> </menuchoice
+></term>
+<listitem
+><para
+>Tez Süzgeci <action
+>açar/kapatır</action
+> (gösterir/gizler). <screenshot>
+<screeninfo
+>Tez Süzgeç</screeninfo>
+<mediaobject>
+<imageobject
+><imagedata fileref="quick-filter.png" format="PNG"/></imageobject>
+<textobject
+><phrase
+>Tez Süzgeç</phrase
+></textobject>
+</mediaobject>
+</screenshot>
+</para
+></listitem>
+</varlistentry>
+
+</variablelist>
+
+<para
+>Ayrıca &akregator;, yaygın &kde; <guimenu
+>Ayarlar</guimenu
+> ve <guimenu
+>Yardım</guimenu
+> menü ögelerini içerir; daha çok bilgi için &kde; Temelleri’nin <ulink url="help:/fundamentals/menus.html#menus-settings"
+>Ayarlar Menüsü</ulink
+> ve <ulink url="help:/fundamentals/menus.html#menus-help"
+>Yardım Menüsü</ulink
+> bölümlerini okuyun. </para>
+
+<para
+>Menüde sağlanan birçok eylem; besleme listesinin, yazı listesinin ve yazı görüntüleyicisinin bağlam menülerinde de vardır. </para>
+
+</sect2>
+
+</sect1>
+</chapter>
+
+<chapter id="credits">
+
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&akregator; </para>
+<para
+>Program telif hakkı 2004–2010 Akregator yazarları </para>
+
+<para
+>Belgelendirme telif hakkı 2006 Frank Osterfeld <email
+>frank.osterfeld@kdemail.net</email
+> </para>
+
+<para
+>Belgelendirme telif hakkı 2006 &Anne-Marie.Mahfouf; &Anne-Marie.Mahfouf.mail; </para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </chapter>
+
+&documentation.index;
+</book>
+<!--
+Local Variables:
+mode: sgml
+sgml-minimize-attributes: nil
+sgml-general-insert-case: lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+-->
