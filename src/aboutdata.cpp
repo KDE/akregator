@@ -22,7 +22,7 @@ AboutData::AboutData()
                  QStringLiteral(AKREGATOR_VERSION),
                  i18n("A KDE Feed Reader"),
                  KAboutLicense::GPL,
-                 i18n("Copyright © 2004–%1 Akregator authors", u"2026"_s),
+                 i18n("Copyright © 2004–%1 Akregator authors", u"2027"_s),
                  QString(),
                  u"https://userbase.kde.org/Akregator"_s)
 {
